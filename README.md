@@ -2,6 +2,8 @@
 
 **Specializing Sub-10 MB Language Models for Embedded Tool-Calling on Microcontrollers**
 
+[![DOI](https://img.shields.io/badge/DOI-10.13140%2FRG.2.2.17187.69926-00CCBB.svg)](https://doi.org/10.13140/RG.2.2.17187.69926)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--0963--7520-A6CE39.svg)](https://orcid.org/0009-0005-0963-7520)
 [![Paper PDF](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](paper/tinytools.pdf)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Target: ESP32-S3](https://img.shields.io/badge/Hardware-XIAO_ESP32--S3-00979D.svg)](firmware/tinytools_esp32/)
@@ -145,10 +147,12 @@ If you find TinyTools useful in your work, please cite:
   title   = {TinyTools: Specializing Sub-10 MB Language Models for Embedded Tool-Calling on Microcontrollers},
   author  = {Chanchien, Gustavo S.},
   year    = {2026},
-  note    = {Preprint. Code and ESP32-S3 firmware: \url{https://github.com/gustavochanchien/TinyTools}}
+  month   = {December},
+  doi     = {10.13140/RG.2.2.17187.69926},
+  url     = {https://doi.org/10.13140/RG.2.2.17187.69926},
+  note    = {ResearchGate Preprint. Code and ESP32-S3 firmware: \url{https://github.com/gustavochanchien/TinyTools}}
 }
 ```
-*(Update with the ResearchGate DOI once minted!)*
 
 ## License
 
