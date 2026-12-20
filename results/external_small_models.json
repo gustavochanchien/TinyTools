@@ -1,0 +1,541 @@
+{
+  "bert_tiny": {
+    "model_name": "prajjwal1/bert-tiny",
+    "type": "discriminative_classifier_only",
+    "memory": {
+      "total_params": 4388242,
+      "embedding_params": 0,
+      "non_embedding_params": 4388242,
+      "embedding_pct": 0.0,
+      "fp32_mb": 16.74,
+      "fp16_mb": 8.37,
+      "int8_mb": 4.185,
+      "int4_mb": 2.223
+    },
+    "fp_clean": {
+      "tool_acc": 92.96,
+      "by_slice_tool_acc": {
+        "multi_arg": 90.0,
+        "no_arg": 91.0,
+        "no_tool": 93.97,
+        "single_arg": 94.91
+      }
+    },
+    "fp_asr": {
+      "tool_acc": 57.39,
+      "by_slice_tool_acc": {
+        "multi_arg": 64.0,
+        "no_arg": 37.0,
+        "no_tool": 95.69,
+        "single_arg": 54.17
+      }
+    },
+    "int4_clean": {
+      "tool_acc": 92.44,
+      "by_slice_tool_acc": {
+        "multi_arg": 92.0,
+        "no_arg": 90.0,
+        "no_tool": 93.97,
+        "single_arg": 93.98
+      }
+    },
+    "int4_asr": {
+      "tool_acc": 57.39,
+      "by_slice_tool_acc": {
+        "multi_arg": 56.0,
+        "no_arg": 37.0,
+        "no_tool": 96.55,
+        "single_arg": 55.56
+      }
+    },
+    "int4_clinc_oos": {
+      "tool_acc": 89.6,
+      "by_slice_tool_acc": {
+        "no_tool": 89.6
+      }
+    },
+    "int4_edge_challenge": {
+      "tool_acc": 52.08,
+      "by_slice_tool_acc": {
+        "heavy_asr": 33.33,
+        "indirect_slang": 66.67,
+        "negation_cancel": 8.33,
+        "unseen_entities": 100.0
+      }
+    }
+  },
+  "smollm2_135m_sft": {
+    "model_name": "HuggingFaceTB/SmolLM2-135M",
+    "type": "edge_llm_sft_upper_bound",
+    "memory": {
+      "total_params": 134515008,
+      "embedding_params": 0,
+      "non_embedding_params": 134515008,
+      "embedding_pct": 0.0,
+      "fp32_mb": 513.134,
+      "fp16_mb": 256.567,
+      "int8_mb": 128.284,
+      "int4_mb": 68.151
+    },
+    "fp_clean": {
+      "overall": {
+        "syntax_valid": 100.0,
+        "tool_acc": 88.83,
+        "arg_em": 78.35,
+        "arg_f1": 81.66,
+        "exact_match": 71.82,
+        "false_trigger": 1.2,
+        "false_abstention": 3.26
+      },
+      "by_slice": {
+        "multi_arg": {
+          "syntax_valid": 100.0,
+          "tool_acc": 90.0,
+          "arg_em": 24.0,
+          "arg_f1": 58.53,
+          "exact_match": 24.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "syntax_valid": 100.0,
+          "tool_acc": 87.0,
+          "arg_em": 94.0,
+          "arg_f1": 94.0,
+          "exact_match": 82.0,
+          "false_trigger": 0.0,
+          "false_abstention": 4.0
+        },
+        "no_tool": {
+          "syntax_valid": 100.0,
+          "tool_acc": 93.97,
+          "arg_em": 96.55,
+          "arg_f1": 96.55,
+          "exact_match": 93.97,
+          "false_trigger": 6.03,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "syntax_valid": 100.0,
+          "tool_acc": 87.5,
+          "arg_em": 66.67,
+          "arg_f1": 67.59,
+          "exact_match": 61.57,
+          "false_trigger": 0.0,
+          "false_abstention": 4.63
+        }
+      },
+      "avg_output_tokens": 18.41
+    },
+    "fp_asr": {
+      "overall": {
+        "syntax_valid": 100.0,
+        "tool_acc": 62.2,
+        "arg_em": 57.56,
+        "arg_f1": 59.0,
+        "exact_match": 38.14,
+        "false_trigger": 1.37,
+        "false_abstention": 21.65
+      },
+      "by_slice": {
+        "multi_arg": {
+          "syntax_valid": 100.0,
+          "tool_acc": 68.0,
+          "arg_em": 6.0,
+          "arg_f1": 21.4,
+          "exact_match": 6.0,
+          "false_trigger": 0.0,
+          "false_abstention": 16.0
+        },
+        "no_arg": {
+          "syntax_valid": 100.0,
+          "tool_acc": 42.5,
+          "arg_em": 80.5,
+          "arg_f1": 80.5,
+          "exact_match": 28.5,
+          "false_trigger": 0.0,
+          "false_abstention": 34.5
+        },
+        "no_tool": {
+          "syntax_valid": 100.0,
+          "tool_acc": 93.1,
+          "arg_em": 96.55,
+          "arg_f1": 96.55,
+          "exact_match": 93.1,
+          "false_trigger": 6.9,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "syntax_valid": 100.0,
+          "tool_acc": 62.5,
+          "arg_em": 27.31,
+          "arg_f1": 27.62,
+          "exact_match": 25.0,
+          "false_trigger": 0.0,
+          "false_abstention": 22.69
+        }
+      },
+      "avg_output_tokens": 18.31
+    },
+    "int4_clean": {
+      "overall": {
+        "syntax_valid": 0.0,
+        "tool_acc": 0.0,
+        "arg_em": 0.0,
+        "arg_f1": 0.0,
+        "exact_match": 0.0,
+        "false_trigger": 19.93,
+        "false_abstention": 0.0
+      },
+      "by_slice": {
+        "multi_arg": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_tool": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 100.0,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        }
+      },
+      "avg_output_tokens": 64.0
+    },
+    "int4_asr": {
+      "overall": {
+        "syntax_valid": 0.0,
+        "tool_acc": 0.0,
+        "arg_em": 0.0,
+        "arg_f1": 0.0,
+        "exact_match": 0.0,
+        "false_trigger": 19.93,
+        "false_abstention": 0.0
+      },
+      "by_slice": {
+        "multi_arg": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_tool": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 100.0,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        }
+      },
+      "avg_output_tokens": 64.0
+    },
+    "int4_clinc_oos": {
+      "overall": {
+        "syntax_valid": 0.0,
+        "tool_acc": 0.0,
+        "arg_em": 0.0,
+        "arg_f1": 0.0,
+        "exact_match": 0.0,
+        "false_trigger": 100.0,
+        "false_abstention": 0.0
+      },
+      "by_slice": {
+        "no_tool": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 100.0,
+          "false_abstention": 0.0
+        }
+      },
+      "avg_output_tokens": 64.0
+    },
+    "int4_edge_challenge": {
+      "overall": {
+        "syntax_valid": 0.0,
+        "tool_acc": 0.0,
+        "arg_em": 0.0,
+        "arg_f1": 0.0,
+        "exact_match": 0.0,
+        "false_trigger": 25.0,
+        "false_abstention": 0.0
+      },
+      "by_slice": {
+        "heavy_asr": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "indirect_slang": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "negation_cancel": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 100.0,
+          "false_abstention": 0.0
+        },
+        "unseen_entities": {
+          "syntax_valid": 0.0,
+          "tool_acc": 0.0,
+          "arg_em": 0.0,
+          "arg_f1": 0.0,
+          "exact_match": 0.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        }
+      },
+      "avg_output_tokens": 64.0
+    }
+  },
+  "qwen25_05b_5shot": {
+    "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+    "type": "general_instruct_llm_5shot_chat",
+    "memory": {
+      "total_params": 494032768,
+      "embedding_params": 0,
+      "non_embedding_params": 494032768,
+      "embedding_pct": 0.0,
+      "fp32_mb": 1884.585,
+      "fp16_mb": 942.293,
+      "int8_mb": 471.146,
+      "int4_mb": 250.297
+    },
+    "bf16_clean": {
+      "overall": {
+        "syntax_valid": 98.45,
+        "tool_acc": 55.33,
+        "arg_em": 43.64,
+        "arg_f1": 45.69,
+        "exact_match": 26.8,
+        "false_trigger": 10.82,
+        "false_abstention": 6.7
+      },
+      "by_slice": {
+        "multi_arg": {
+          "syntax_valid": 96.0,
+          "tool_acc": 70.0,
+          "arg_em": 0.0,
+          "arg_f1": 14.47,
+          "exact_match": 0.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "syntax_valid": 98.5,
+          "tool_acc": 47.5,
+          "arg_em": 64.5,
+          "arg_f1": 64.5,
+          "exact_match": 33.5,
+          "false_trigger": 0.0,
+          "false_abstention": 13.0
+        },
+        "no_tool": {
+          "syntax_valid": 98.28,
+          "tool_acc": 45.69,
+          "arg_em": 68.97,
+          "arg_f1": 68.97,
+          "exact_match": 45.69,
+          "false_trigger": 54.31,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "syntax_valid": 99.07,
+          "tool_acc": 64.35,
+          "arg_em": 20.83,
+          "arg_f1": 22.99,
+          "exact_match": 16.67,
+          "false_trigger": 0.0,
+          "false_abstention": 6.02
+        }
+      },
+      "avg_output_tokens": 18.04
+    },
+    "bf16_asr": {
+      "overall": {
+        "syntax_valid": 98.11,
+        "tool_acc": 50.0,
+        "arg_em": 44.16,
+        "arg_f1": 45.87,
+        "exact_match": 22.34,
+        "false_trigger": 11.17,
+        "false_abstention": 9.45
+      },
+      "by_slice": {
+        "multi_arg": {
+          "syntax_valid": 96.0,
+          "tool_acc": 66.0,
+          "arg_em": 0.0,
+          "arg_f1": 13.27,
+          "exact_match": 0.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "syntax_valid": 99.5,
+          "tool_acc": 41.0,
+          "arg_em": 70.0,
+          "arg_f1": 70.0,
+          "exact_match": 29.0,
+          "false_trigger": 0.0,
+          "false_abstention": 16.0
+        },
+        "no_tool": {
+          "syntax_valid": 94.83,
+          "tool_acc": 43.97,
+          "arg_em": 74.14,
+          "arg_f1": 74.14,
+          "exact_match": 43.97,
+          "false_trigger": 56.03,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "syntax_valid": 99.07,
+          "tool_acc": 57.87,
+          "arg_em": 14.35,
+          "arg_f1": 15.9,
+          "exact_match": 9.72,
+          "false_trigger": 0.0,
+          "false_abstention": 10.19
+        }
+      },
+      "avg_output_tokens": 17.9
+    },
+    "bf16_clinc_oos": {
+      "overall": {
+        "syntax_valid": 99.2,
+        "tool_acc": 52.4,
+        "arg_em": 77.2,
+        "arg_f1": 77.2,
+        "exact_match": 52.4,
+        "false_trigger": 47.6,
+        "false_abstention": 0.0
+      },
+      "by_slice": {
+        "no_tool": {
+          "syntax_valid": 99.2,
+          "tool_acc": 52.4,
+          "arg_em": 77.2,
+          "arg_f1": 77.2,
+          "exact_match": 52.4,
+          "false_trigger": 47.6,
+          "false_abstention": 0.0
+        }
+      },
+      "avg_output_tokens": 15.02
+    },
+    "bf16_edge_challenge": {
+      "overall": {
+        "syntax_valid": 100.0,
+        "tool_acc": 60.42,
+        "arg_em": 66.67,
+        "arg_f1": 68.75,
+        "exact_match": 43.75,
+        "false_trigger": 18.75,
+        "false_abstention": 4.17
+      },
+      "by_slice": {
+        "heavy_asr": {
+          "syntax_valid": 100.0,
+          "tool_acc": 91.67,
+          "arg_em": 91.67,
+          "arg_f1": 91.67,
+          "exact_match": 83.33,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "indirect_slang": {
+          "syntax_valid": 100.0,
+          "tool_acc": 50.0,
+          "arg_em": 66.67,
+          "arg_f1": 70.83,
+          "exact_match": 33.33,
+          "false_trigger": 0.0,
+          "false_abstention": 16.67
+        },
+        "negation_cancel": {
+          "syntax_valid": 100.0,
+          "tool_acc": 25.0,
+          "arg_em": 58.33,
+          "arg_f1": 58.33,
+          "exact_match": 25.0,
+          "false_trigger": 75.0,
+          "false_abstention": 0.0
+        },
+        "unseen_entities": {
+          "syntax_valid": 100.0,
+          "tool_acc": 75.0,
+          "arg_em": 50.0,
+          "arg_f1": 54.17,
+          "exact_match": 33.33,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        }
+      },
+      "avg_output_tokens": 17.98
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "tts_engine": "Kokoro-82M (4 voices)",
+  "asr_engine": "faster-whisper (small.en)",
+  "n": 582,
+  "wer_clean_pct": 7.38,
+  "cer_clean_pct": 4.29,
+  "wer_noisy_pct": 10.84,
+  "cer_noisy_pct": 5.88,
+  "models": {
+    "R4_bal_heal_replay_kl": {
+      "real_asr_clean_em": 70.27,
+      "real_asr_clean_tool": 90.55,
+      "real_asr_noisy_em": 67.7,
+      "real_asr_noisy_tool": 88.32
+    },
+    "8m_compact_hnet256_s42": {
+      "real_asr_clean_em": 55.84,
+      "real_asr_clean_tool": 75.77,
+      "real_asr_noisy_em": 54.47,
+      "real_asr_noisy_tool": 75.43
+    },
+    "8m_compact_v4096_robust": {
+      "real_asr_clean_em": 67.35,
+      "real_asr_clean_tool": 87.63,
+      "real_asr_noisy_em": 64.78,
+      "real_asr_noisy_tool": 84.88
+    },
+    "8m_compact_hnet256_robust": {
+      "real_asr_clean_em": 50.34,
+      "real_asr_clean_tool": 70.79,
+      "real_asr_noisy_em": 48.45,
+      "real_asr_noisy_tool": 69.07
+    },
+    "1m_compact_v2048_mtp3_s42": {
+      "real_asr_clean_em": 69.76,
+      "real_asr_clean_tool": 89.35,
+      "real_asr_noisy_em": 64.95,
+      "real_asr_noisy_tool": 84.54
+    },
+    "A1_1m_stage2_mtp3_v2048_s42": {
+      "real_asr_clean_em": 62.54,
+      "real_asr_clean_tool": 85.74,
+      "real_asr_noisy_em": 60.48,
+      "real_asr_noisy_tool": 82.82
+    },
+    "A1_3m_stage2_mtp3_v2048_s42": {
+      "real_asr_clean_em": 64.09,
+      "real_asr_clean_tool": 86.43,
+      "real_asr_noisy_em": 61.51,
+      "real_asr_noisy_tool": 84.54
+    },
+    "A1_8m_stage2_mtp3_v4096_s42": {
+      "real_asr_clean_em": 67.18,
+      "real_asr_clean_tool": 90.03,
+      "real_asr_noisy_em": 65.12,
+      "real_asr_noisy_tool": 87.46
+    },
+    "A2_8m_stage2_cad_noise_kl": {
+      "real_asr_clean_em": 65.81,
+      "real_asr_clean_tool": 87.11,
+      "real_asr_noisy_em": 63.4,
+      "real_asr_noisy_tool": 85.57
+    },
+    "A2_8m_stage2_joint_all_mtp3": {
+      "real_asr_clean_em": 67.53,
+      "real_asr_clean_tool": 88.83,
+      "real_asr_noisy_em": 65.46,
+      "real_asr_noisy_tool": 86.43
+    },
+    "A3_1m_stage2_mtp3_qad": {
+      "real_asr_clean_em": 66.32,
+      "real_asr_clean_tool": 86.94,
+      "real_asr_noisy_em": 63.23,
+      "real_asr_noisy_tool": 84.02
+    },
+    "A3_8m_stage2_mtp3_qad": {
+      "real_asr_clean_em": 71.82,
+      "real_asr_clean_tool": 91.07,
+      "real_asr_noisy_em": 69.24,
+      "real_asr_noisy_tool": 88.66
+    },
+    "A3_8m_joint_mtp3_qad": {
+      "real_asr_clean_em": 66.84,
+      "real_asr_clean_tool": 89.69,
+      "real_asr_noisy_em": 65.29,
+      "real_asr_noisy_tool": 87.63
+    },
+    "A4_8m_ab_low": {
+      "real_asr_clean_em": 71.48,
+      "real_asr_clean_tool": 91.58,
+      "real_asr_noisy_em": 68.9,
+      "real_asr_noisy_tool": 89.52
+    },
+    "A4_8m_lora_r64": {
+      "real_asr_clean_em": 70.45,
+      "real_asr_clean_tool": 88.66,
+      "real_asr_noisy_em": 67.7,
+      "real_asr_noisy_tool": 86.08
+    }
+  }
+}

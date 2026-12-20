@@ -1,0 +1,31 @@
+# Python / Virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local training runs, checkpoints & downloaded raw datasets
+runs/
+data/*.jsonl
+data/real_asr_audio/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Build & LaTeX intermediates
+build/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

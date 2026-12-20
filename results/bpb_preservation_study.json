@@ -1,0 +1,941 @@
+{
+  "diagnostics": {
+    "fertility": {
+      "massive_4k_on_tinystories_dev": {
+        "tokens_per_byte": 0.3159,
+        "bytes_per_token": 3.166
+      },
+      "balanced_4k_on_tinystories_dev": {
+        "tokens_per_byte": 0.262,
+        "bytes_per_token": 3.817
+      },
+      "massive_4k_on_massive_test": {
+        "tokens_per_byte": 0.2533,
+        "bytes_per_token": 3.948
+      },
+      "balanced_4k_on_massive_test": {
+        "tokens_per_byte": 0.2595,
+        "bytes_per_token": 3.853
+      }
+    },
+    "pre_sft_floors": {
+      "massive_4k_unhealed_fp32": {
+        "tinystories_bpb": 1.7747,
+        "tinystories_token_ppl": 54.98,
+        "evaluated_bytes": 82024
+      },
+      "balanced_4k_unhealed_fp32": {
+        "tinystories_bpb": 0.6572,
+        "tinystories_token_ppl": 5.9,
+        "evaluated_bytes": 83212
+      },
+      "balanced_4k_healed_fp32": {
+        "tinystories_bpb": 0.5624,
+        "tinystories_token_ppl": 4.56,
+        "evaluated_bytes": 83212
+      },
+      "balanced_4k_healed_int4": {
+        "tinystories_bpb": 0.6469,
+        "tinystories_token_ppl": 5.73,
+        "evaluated_bytes": 83212
+      }
+    },
+    "heal_stats": {
+      "pre_dev_ce": 2.8039,
+      "post_dev_ce": 2.0643,
+      "train_blocks": 3285,
+      "heal_time_s": 24.5
+    }
+  },
+  "runs": {
+    "R0_baseline_massive4k": {
+      "label": "R0_baseline_massive4k",
+      "memory": {
+        "total_params": 7895808,
+        "embedding_params": 1059072,
+        "non_embedding_params": 6836736,
+        "embedding_pct": 13.41,
+        "fp32_mb": 30.12,
+        "fp16_mb": 15.06,
+        "int8_mb": 7.53,
+        "int4_mb": 4.0
+      },
+      "bpb_fp32": {
+        "tinystories_bpb": 5.0639,
+        "tinystories_token_ppl": 92372.47,
+        "evaluated_bytes": 82024
+      },
+      "bpb_int4": {
+        "tinystories_bpb": 4.9921,
+        "tinystories_token_ppl": 78544.38,
+        "evaluated_bytes": 82024
+      },
+      "int4_unconstrained": {
+        "clean_em": 73.37,
+        "tool_acc": 90.03,
+        "syntax_valid": 99.83,
+        "seen_slot_em": 77.32,
+        "m_unseen_72": 12.5,
+        "c_unseen_12": 0.0,
+        "negation_12": 0.0,
+        "asr_em": 32.99,
+        "clinc_oos": 81.2,
+        "clean_ft": 10.34
+      },
+      "int4_spantrie": {
+        "clean_em": 77.15,
+        "tool_acc": 90.21,
+        "syntax_valid": 100.0,
+        "seen_slot_em": 80.93,
+        "m_unseen_72": 33.33,
+        "c_unseen_12": 16.67,
+        "negation_12": 0.0,
+        "asr_em": 34.19,
+        "clinc_oos": 81.2,
+        "clean_ft": 10.34
+      },
+      "int4_story_samples": [
+        "Once upon a time, a little robot named Tim wanted to where nifia nifia ny 'tbreaka ny 't't friday nyia ny 't ny 't ny  end",
+        "Lily looked outside the window and saw a big highest of next three sugars  calendar next ten sugars  end",
+        "Tom was very happy because his friend gave him a 't monday 't     be  end"
+      ],
+      "train_config": {
+        "source": "runs/8m_compact_v4096_s42"
+      }
+    },
+    "R0b_baseline_massive4k_copyaug": {
+      "label": "R0b_baseline_massive4k_copyaug",
+      "memory": {
+        "total_params": 7895808,
+        "embedding_params": 1059072,
+        "non_embedding_params": 6836736,
+        "embedding_pct": 13.41,
+        "fp32_mb": 30.12,
+        "fp16_mb": 15.06,
+        "int8_mb": 7.53,
+        "int4_mb": 4.0
+      },
+      "bpb_fp32": {
+        "tinystories_bpb": 5.1568,
+        "tinystories_token_ppl": 113929.64,
+        "evaluated_bytes": 82024
+      },
+      "bpb_int4": {
+        "tinystories_bpb": 5.0303,
+        "tinystories_token_ppl": 85612.76,
+        "evaluated_bytes": 82024
+      },
+      "int4_unconstrained": {
+        "clean_em": 77.84,
+        "tool_acc": 91.24,
+        "syntax_valid": 99.31,
+        "seen_slot_em": 85.57,
+        "m_unseen_72": 34.72,
+        "c_unseen_12": 16.67,
+        "negation_12": 0.0,
+        "asr_em": 21.82,
+        "clinc_oos": 75.8,
+        "clean_ft": 12.07
+      },
+      "int4_spantrie": {
+        "clean_em": 79.55,
+        "tool_acc": 91.92,
+        "syntax_valid": 100.0,
+        "seen_slot_em": 86.6,
+        "m_unseen_72": 44.44,
+        "c_unseen_12": 66.67,
+        "negation_12": 0.0,
+        "asr_em": 22.68,
+        "clinc_oos": 75.8,
+        "clean_ft": 12.07
+      },
+      "int4_story_samples": [
+        "Once upon a time, a little robot named Tim wanted to some morning  call ",
+        "Lily looked outside the window and saw a big, will comeingow and goingum  or goingingum  ones wouldingum  end",
+        "Tom was very happy because his friend gave him a happy too happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy happy"
+      ],
+      "train_config": {
+        "source": "runs/8m_compact_v4096_copyaug_s42"
+      }
+    },
+    "R1_balvocab": {
+      "label": "R1_balvocab",
+      "memory": {
+        "total_params": 7895808,
+        "embedding_params": 1059072,
+        "non_embedding_params": 6836736,
+        "embedding_pct": 13.41,
+        "fp32_mb": 30.12,
+        "fp16_mb": 15.06,
+        "int8_mb": 7.53,
+        "int4_mb": 4.0
+      },
+      "bpb_fp32": {
+        "tinystories_bpb": 3.5756,
+        "tinystories_token_ppl": 15572.71,
+        "evaluated_bytes": 83212
+      },
+      "bpb_int4": {
+        "tinystories_bpb": 3.5587,
+        "tinystories_token_ppl": 14878.44,
+        "evaluated_bytes": 83212
+      },
+      "int4_unconstrained": {
+        "clean_em": 75.43,
+        "tool_acc": 89.35,
+        "syntax_valid": 99.48,
+        "seen_slot_em": 85.05,
+        "m_unseen_72": 20.83,
+        "c_unseen_12": 0.0,
+        "negation_12": 0.0,
+        "asr_em": 37.63,
+        "clinc_oos": 67.2,
+        "clean_ft": 18.97
+      },
+      "int4_spantrie": {
+        "clean_em": 78.01,
+        "tool_acc": 89.52,
+        "syntax_valid": 100.0,
+        "seen_slot_em": 87.63,
+        "m_unseen_72": 34.72,
+        "c_unseen_12": 8.33,
+        "negation_12": 0.0,
+        "asr_em": 35.91,
+        "clinc_oos": 67.4,
+        "clean_ft": 18.97
+      },
+      "int4_story_samples": [
+        "Once upon a time, a little robot named Tim wanted to go me there little robot robot  e that  end",
+        "Lily looked outside the window and saw a big house  a nice house  call  end",
+        "Tom was very happy because his friend gave him a other kids  ones two  call  accdays ivivivde two  end"
+      ],
+      "train_config": {
+        "run_id": "R1_balvocab",
+        "model_name": "roneneldan/TinyStories-8M",
+        "fmt": "compact",
+        "vocab_size_requested": 4096,
+        "vocab_size_actual": 4137,
+        "arch": "gptneo",
+        "epochs": 12,
+        "batch_size": 32,
+        "lr": 0.0003,
+        "seed": 42,
+        "replay_weight": 0.0,
+        "kl_weight": 0.0,
+        "use_lora": false,
+        "lora_r": 0,
+        "freeze_bottom_layers": 0,
+        "use_llrd": false,
+        "augment_copy": false,
+        "best_val_ce": 0.38353,
+        "train_time_s": 12.0,
+        "adapted_memory": {
+          "total_params": 7895808,
+          "embedding_params": 1059072,
+          "non_embedding_params": 6836736,
+          "embedding_pct": 13.41,
+          "fp32_mb": 30.12,
+          "fp16_mb": 15.06,
+          "int8_mb": 7.53,
+          "int4_mb": 4.0
+        }
+      }
+    },
+    "R2_balvocab_heal": {
+      "label": "R2_balvocab_heal",
+      "memory": {
+        "total_params": 7895808,
+        "embedding_params": 1059072,
+        "non_embedding_params": 6836736,
+        "embedding_pct": 13.41,
+        "fp32_mb": 30.12,
+        "fp16_mb": 15.06,
+        "int8_mb": 7.53,
+        "int4_mb": 4.0
+      },
+      "bpb_fp32": {
+        "tinystories_bpb": 3.9346,
+        "tinystories_token_ppl": 41054.43,
+        "evaluated_bytes": 83212
+      },
+      "bpb_int4": {
+        "tinystories_bpb": 3.9071,
+        "tinystories_token_ppl": 38115.38,
+        "evaluated_bytes": 83212
+      },
+      "int4_unconstrained": {
+        "clean_em": 76.63,
+        "tool_acc": 91.07,
+        "syntax_valid": 100.0,
+        "seen_slot_em": 87.11,
+        "m_unseen_72": 16.67,
+        "c_unseen_12": 0.0,
+        "negation_12": 0.0,
+        "asr_em": 35.91,
+        "clinc_oos": 81.6,
+        "clean_ft": 15.52
+      },
+      "int4_spantrie": {
+        "clean_em": 79.73,
+        "tool_acc": 91.07,
+        "syntax_valid": 100.0,
+        "seen_slot_em": 88.14,
+        "m_unseen_72": 38.89,
+        "c_unseen_12": 25.0,
+        "negation_12": 0.0,
+        "asr_em": 35.74,
+        "clinc_oos": 81.6,
+        "clean_ft": 15.52
+      },
+      "int4_story_samples": [
+        "Once upon a time, a little robot named Tim wanted to ten and ten 't  name robot  ivory  call  any rat  end",
+        "Lily looked outside the window and saw a big  call f  party  end",
+        "Tom was very happy because his friend gave him a happy surprise happy  any do  end"
+      ],
+      "train_config": {
+        "run_id": "R2_balvocab_heal",
+        "model_name": "roneneldan/TinyStories-8M",
+        "fmt": "compact",
+        "vocab_size_requested": 4096,
+        "vocab_size_actual": 4137,
+        "arch": "gptneo",
+        "epochs": 12,
+        "batch_size": 32,
+        "lr": 0.0003,
+        "seed": 42,
+        "replay_weight": 0.0,
+        "kl_weight": 0.0,
+        "use_lora": false,
+        "lora_r": 0,
+        "freeze_bottom_layers": 0,
+        "use_llrd": false,
+        "augment_copy": false,
+        "best_val_ce": 0.36594,
+        "train_time_s": 11.9,
+        "adapted_memory": {
+          "total_params": 7895808,
+          "embedding_params": 1059072,
+          "non_embedding_params": 6836736,
+          "embedding_pct": 13.41,
+          "fp32_mb": 30.12,
+          "fp16_mb": 15.06,
+          "int8_mb": 7.53,
+          "int4_mb": 4.0
+        }
+      }
+    },
+    "R3_bal_heal_replay": {
+      "label": "R3_bal_heal_replay",
+      "memory": {
+        "total_params": 7895808,
+        "embedding_params": 1059072,
+        "non_embedding_params": 6836736,
+        "embedding_pct": 13.41,
+        "fp32_mb": 30.12,
+        "fp16_mb": 15.06,
+        "int8_mb": 7.53,
+        "int4_mb": 4.0
+      },
+      "bpb_fp32": {
+        "tinystories_bpb": 0.6743,
+        "tinystories_token_ppl": 6.17,
+        "evaluated_bytes": 83212
+      },
+      "bpb_int4": {
+        "tinystories_bpb": 0.728,
+        "tinystories_token_ppl": 7.14,
+        "evaluated_bytes": 83212
+      },
+      "int4_unconstrained": {
+        "clean_em": 76.12,
+        "tool_acc": 90.03,
+        "syntax_valid": 98.97,
+        "seen_slot_em": 87.63,
+        "m_unseen_72": 20.83,
+        "c_unseen_12": 8.33,
+        "negation_12": 0.0,
+        "asr_em": 35.4,
+        "clinc_oos": 84.0,
+        "clean_ft": 11.21
+      },
+      "int4_spantrie": {
+        "clean_em": 79.04,
+        "tool_acc": 90.72,
+        "syntax_valid": 100.0,
+        "seen_slot_em": 89.18,
+        "m_unseen_72": 37.5,
+        "c_unseen_12": 33.33,
+        "negation_12": 0.0,
+        "asr_em": 35.57,
+        "clinc_oos": 84.0,
+        "clean_ft": 11.21
+      },
+      "int4_story_samples": [
+        "Once upon a time, a little robot named Tim wanted to take a trip. He asked his mom, \"Mom, can I go to the park with my robot?\"\n\nHis mom said, \"Yes, Tim, you can go",
+        "Lily looked outside the window and saw a big door. She opened it and saw a surprise. It was a bird with a broken bird. It had been looking for a home.\n\nLily was scared and confused.",
+        "Tom was very happy because his friend gave him a big hug. They both started to play together and have lots of fun. \n\nWhen it was time to go home, the boy was sad and started to miss his friend"
+      ],
+      "train_config": {
+        "run_id": "R3_bal_heal_replay",
+        "model_name": "roneneldan/TinyStories-8M",
+        "fmt": "compact",
+        "vocab_size_requested": 4096,
+        "vocab_size_actual": 4137,
+        "arch": "gptneo",
+        "epochs": 12,
+        "batch_size": 32,
+        "lr": 0.0003,
+        "seed": 42,
+        "replay_weight": 0.3,
+        "kl_weight": 0.0,
+        "use_lora": false,
+        "lora_r": 0,
+        "freeze_bottom_layers": 0,
+        "use_llrd": false,
+        "augment_copy": false,
+        "best_val_ce": 0.29905,
+        "train_time_s": 20.9,
+        "adapted_memory": {
+          "total_params": 7895808,
+          "embedding_params": 1059072,
+          "non_embedding_params": 6836736,
+          "embedding_pct": 13.41,
+          "fp32_mb": 30.12,
+          "fp16_mb": 15.06,
+          "int8_mb": 7.53,
+          "int4_mb": 4.0
+        }
+      }
+    },
+    "R4_bal_heal_replay_kl": {
+      "label": "R4_bal_heal_replay_kl",
+      "memory": {
+        "total_params": 7895808,
+        "embedding_params": 1059072,
+        "non_embedding_params": 6836736,
+        "embedding_pct": 13.41,
+        "fp32_mb": 30.12,
+        "fp16_mb": 15.06,
+        "int8_mb": 7.53,
+        "int4_mb": 4.0
+      },
+      "bpb_fp32": {
+        "tinystories_bpb": 0.645,
+        "tinystories_token_ppl": 5.71,
+        "evaluated_bytes": 83212
+      },
+      "bpb_int4": {
+        "tinystories_bpb": 0.7003,
+        "tinystories_token_ppl": 6.62,
+        "evaluated_bytes": 83212
+      },
+      "int4_unconstrained": {
+        "clean_em": 76.46,
+        "tool_acc": 90.89,
+        "syntax_valid": 98.97,
+        "seen_slot_em": 83.51,
+        "m_unseen_72": 20.83,
+        "c_unseen_12": 8.33,
+        "negation_12": 0.0,
+        "asr_em": 38.49,
+        "clinc_oos": 88.8,
+        "clean_ft": 8.62
+      },
+      "int4_spantrie": {
+        "clean_em": 78.69,
+        "tool_acc": 91.58,
+        "syntax_valid": 100.0,
+        "seen_slot_em": 84.02,
+        "m_unseen_72": 36.11,
+        "c_unseen_12": 50.0,
+        "negation_12": 0.0,
+        "asr_em": 38.49,
+        "clinc_oos": 88.8,
+        "clean_ft": 8.62
+      },
+      "int4_story_samples": [
+        "Once upon a time, a little robot named Tim wanted to travel to his friend, a girl named Sally. They went to the park and played together. Tim was very happy to have a new friend to play with.\n\nAt the",
+        "Lily looked outside the window and saw a big bird flying high in the sky. She wanted to fly like the bird, so she ran inside her house and asked her mom if she could fly. Her mom said no, they",
+        "Tom was very happy because his friend gave him a big hug. He knew his friend was very dependable."
+      ],
+      "train_config": {
+        "run_id": "R4_bal_heal_replay_kl",
+        "model_name": "roneneldan/TinyStories-8M",
+        "fmt": "compact",
+        "vocab_size_requested": 4096,
+        "vocab_size_actual": 4137,
+        "arch": "gptneo",
+        "epochs": 12,
+        "batch_size": 32,
+        "lr": 0.0003,
+        "seed": 42,
+        "replay_weight": 0.25,
+        "kl_weight": 0.2,
+        "use_lora": false,
+        "lora_r": 0,
+        "freeze_bottom_layers": 0,
+        "use_llrd": false,
+        "augment_copy": false,
+        "best_val_ce": 0.30061,
+        "train_time_s": 30.1,
+        "adapted_memory": {
+          "total_params": 7895808,
+          "embedding_params": 1059072,
+          "non_embedding_params": 6836736,
+          "embedding_pct": 13.41,
+          "fp32_mb": 30.12,
+          "fp16_mb": 15.06,
+          "int8_mb": 7.53,
+          "int4_mb": 4.0
+        }
+      }
+    },
+    "R5_bal_heal_replay_lora": {
+      "label": "R5_bal_heal_replay_lora",
+      "memory": {
+        "total_params": 7895808,
+        "embedding_params": 1059072,
+        "non_embedding_params": 6836736,
+        "embedding_pct": 13.41,
+        "fp32_mb": 30.12,
+        "fp16_mb": 15.06,
+        "int8_mb": 7.53,
+        "int4_mb": 4.0
+      },
+      "bpb_fp32": {
+        "tinystories_bpb": 0.6037,
+        "tinystories_token_ppl": 5.1,
+        "evaluated_bytes": 83212
+      },
+      "bpb_int4": {
+        "tinystories_bpb": 0.6958,
+        "tinystories_token_ppl": 6.54,
+        "evaluated_bytes": 83212
+      },
+      "int4_unconstrained": {
+        "clean_em": 63.92,
+        "tool_acc": 83.33,
+        "syntax_valid": 95.53,
+        "seen_slot_em": 62.89,
+        "m_unseen_72": 12.5,
+        "c_unseen_12": 8.33,
+        "negation_12": 0.0,
+        "asr_em": 31.62,
+        "clinc_oos": 68.4,
+        "clean_ft": 18.97
+      },
+      "int4_spantrie": {
+        "clean_em": 70.62,
+        "tool_acc": 86.25,
+        "syntax_valid": 100.0,
+        "seen_slot_em": 72.68,
+        "m_unseen_72": 33.33,
+        "c_unseen_12": 25.0,
+        "negation_12": 0.0,
+        "asr_em": 33.16,
+        "clinc_oos": 68.4,
+        "clean_ft": 18.97
+      },
+      "int4_story_samples": [
+        "Once upon a time, a little robot named Tim wanted to travel to a far away castle. Tim was a very big and shiny, and he was excited to see all the things.\n\nTim went to the castle and saw that it",
+        "Lily looked outside the window and saw a big, shiny car. She put on her dress and ran to the car. She put on her shoes and shoes and put on her shoes. She saw her friends, Ben and Lily",
+        "Tom was very happy because his friend gave him a big smile. The dog went on the way and said goodbye. Tom went home and told his mom all about the dog. He was glad he was there."
+      ],
+      "train_config": {
+        "run_id": "R5_bal_heal_replay_lora",
+        "model_name": "roneneldan/TinyStories-8M",
+        "fmt": "compact",
+        "vocab_size_requested": 4096,
+        "vocab_size_actual": 4137,
+        "arch": "gptneo",
+        "epochs": 14,
+        "batch_size": 32,
+        "lr": 0.001,
+        "seed": 42,
+        "replay_weight": 0.25,
+        "kl_weight": 0.15,
+        "use_lora": true,
+        "lora_r": 16,
+        "freeze_bottom_layers": 0,
+        "use_llrd": false,
+        "augment_copy": false,
+        "best_val_ce": 0.31475,
+        "train_time_s": 47.2,
+        "adapted_memory": {
+          "total_params": 7895808,
+          "embedding_params": 1059072,
+          "non_embedding_params": 6836736,
+          "embedding_pct": 13.41,
+          "fp32_mb": 30.12,
+          "fp16_mb": 15.06,
+          "int8_mb": 7.53,
+          "int4_mb": 4.0
+        }
+      }
+    },
+    "R6_bal_heal_replay_freeze_llrd": {
+      "label": "R6_bal_heal_replay_freeze_llrd",
+      "memory": {
+        "total_params": 7895808,
+        "embedding_params": 1059072,
+        "non_embedding_params": 6836736,
+        "embedding_pct": 13.41,
+        "fp32_mb": 30.12,
+        "fp16_mb": 15.06,
+        "int8_mb": 7.53,
+        "int4_mb": 4.0
+      },
+      "bpb_fp32": {
+        "tinystories_bpb": 0.5941,
+        "tinystories_token_ppl": 4.97,
+        "evaluated_bytes": 83212
+      },
+      "bpb_int4": {
+        "tinystories_bpb": 0.6774,
+        "tinystories_token_ppl": 6.23,
+        "evaluated_bytes": 83212
+      },
+      "int4_unconstrained": {
+        "clean_em": 68.73,
+        "tool_acc": 87.97,
+        "syntax_valid": 98.28,
+        "seen_slot_em": 73.2,
+        "m_unseen_72": 11.11,
+        "c_unseen_12": 8.33,
+        "negation_12": 0.0,
+        "asr_em": 31.96,
+        "clinc_oos": 76.8,
+        "clean_ft": 10.34
+      },
+      "int4_spantrie": {
+        "clean_em": 72.34,
+        "tool_acc": 88.83,
+        "syntax_valid": 100.0,
+        "seen_slot_em": 74.74,
+        "m_unseen_72": 34.72,
+        "c_unseen_12": 33.33,
+        "negation_12": 0.0,
+        "asr_em": 33.16,
+        "clinc_oos": 77.0,
+        "clean_ft": 10.34
+      },
+      "int4_story_samples": [
+        "Once upon a time, a little robot named Tim wanted to help the other robot. Tim thought of a plan. He thought of a plan to make the robot go fast.\n\nTim had a toy that he had to pass the toy",
+        "Lily looked outside the window and saw a big yellow butterfly flying in the sky. She wanted to catch it, but it was too high. Suddenly, she had an idea. She asked her mom to help her hang a ladder",
+        "Tom was very happy because his friend gave him a big hug. They went on a picnic together and Tim got his stick. They had so much fun and played together all day.\n\nAt the end of the day, they"
+      ],
+      "train_config": {
+        "run_id": "R6_bal_heal_replay_freeze_llrd",
+        "model_name": "roneneldan/TinyStories-8M",
+        "fmt": "compact",
+        "vocab_size_requested": 4096,
+        "vocab_size_actual": 4137,
+        "arch": "gptneo",
+        "epochs": 14,
+        "batch_size": 32,
+        "lr": 0.0003,
+        "seed": 42,
+        "replay_weight": 0.25,
+        "kl_weight": 0.2,
+        "use_lora": false,
+        "lora_r": 0,
+        "freeze_bottom_layers": 3,
+        "use_llrd": true,
+        "augment_copy": false,
+        "best_val_ce": 0.29838,
+        "train_time_s": 33.3,
+        "adapted_memory": {
+          "total_params": 7895808,
+          "embedding_params": 1059072,
+          "non_embedding_params": 6836736,
+          "embedding_pct": 13.41,
+          "fp32_mb": 30.12,
+          "fp16_mb": 15.06,
+          "int8_mb": 7.53,
+          "int4_mb": 4.0
+        }
+      }
+    },
+    "R7_hero_bal_heal_rep_kl_copyaug": {
+      "label": "R7_hero_bal_heal_rep_kl_copyaug",
+      "memory": {
+        "total_params": 7895808,
+        "embedding_params": 1059072,
+        "non_embedding_params": 6836736,
+        "embedding_pct": 13.41,
+        "fp32_mb": 30.12,
+        "fp16_mb": 15.06,
+        "int8_mb": 7.53,
+        "int4_mb": 4.0
+      },
+      "bpb_fp32": {
+        "tinystories_bpb": 0.7814,
+        "tinystories_token_ppl": 8.25,
+        "evaluated_bytes": 83212
+      },
+      "bpb_int4": {
+        "tinystories_bpb": 0.8211,
+        "tinystories_token_ppl": 9.18,
+        "evaluated_bytes": 83212
+      },
+      "int4_unconstrained": {
+        "clean_em": 70.96,
+        "tool_acc": 90.72,
+        "syntax_valid": 99.31,
+        "seen_slot_em": 70.62,
+        "m_unseen_72": 19.44,
+        "c_unseen_12": 33.33,
+        "negation_12": 8.33,
+        "asr_em": 25.26,
+        "clinc_oos": 82.2,
+        "clean_ft": 8.62
+      },
+      "int4_spantrie": {
+        "clean_em": 75.95,
+        "tool_acc": 91.24,
+        "syntax_valid": 100.0,
+        "seen_slot_em": 79.9,
+        "m_unseen_72": 34.72,
+        "c_unseen_12": 66.67,
+        "negation_12": 8.33,
+        "asr_em": 26.12,
+        "clinc_oos": 82.2,
+        "clean_ft": 8.62
+      },
+      "int4_story_samples": [
+        "Once upon a time, a little robot named Tim wanted to borrow his toy. Tim wanted to borrow his toy but he didn't want to be able to get it. He asked his friend, a little girl named Sue, if she said",
+        "Lily looked outside the window and saw a big house. She ran to the house and saw a big house with a sign that said \"I am Gut\". She picked up the sign and said \"Have, but we",
+        "Tom was very happy because his friend gave him a big hug. He said it was OKed a little longer. \n\nThe boy smiled and thanked his friend for the surprise. Then, the little boy felt good because"
+      ],
+      "train_config": {
+        "run_id": "R7_hero_bal_heal_rep_kl_copyaug",
+        "model_name": "roneneldan/TinyStories-8M",
+        "fmt": "compact",
+        "vocab_size_requested": 4096,
+        "vocab_size_actual": 4137,
+        "arch": "gptneo",
+        "epochs": 20,
+        "batch_size": 32,
+        "lr": 0.0003,
+        "seed": 42,
+        "replay_weight": 0.25,
+        "kl_weight": 0.2,
+        "use_lora": false,
+        "lora_r": 0,
+        "freeze_bottom_layers": 0,
+        "use_llrd": false,
+        "augment_copy": true,
+        "best_val_ce": 0.2566,
+        "train_time_s": 67.4,
+        "adapted_memory": {
+          "total_params": 7895808,
+          "embedding_params": 1059072,
+          "non_embedding_params": 6836736,
+          "embedding_pct": 13.41,
+          "fp32_mb": 30.12,
+          "fp16_mb": 15.06,
+          "int8_mb": 7.53,
+          "int4_mb": 4.0
+        }
+      }
+    },
+    "R8_hero_lora_rep_kl_copyaug": {
+      "label": "R8_hero_lora_rep_kl_copyaug",
+      "memory": {
+        "total_params": 7895808,
+        "embedding_params": 1059072,
+        "non_embedding_params": 6836736,
+        "embedding_pct": 13.41,
+        "fp32_mb": 30.12,
+        "fp16_mb": 15.06,
+        "int8_mb": 7.53,
+        "int4_mb": 4.0
+      },
+      "bpb_fp32": {
+        "tinystories_bpb": 0.6033,
+        "tinystories_token_ppl": 5.1,
+        "evaluated_bytes": 83212
+      },
+      "bpb_int4": {
+        "tinystories_bpb": 0.6959,
+        "tinystories_token_ppl": 6.55,
+        "evaluated_bytes": 83212
+      },
+      "int4_unconstrained": {
+        "clean_em": 53.78,
+        "tool_acc": 80.76,
+        "syntax_valid": 93.99,
+        "seen_slot_em": 45.88,
+        "m_unseen_72": 16.67,
+        "c_unseen_12": 8.33,
+        "negation_12": 16.67,
+        "asr_em": 22.34,
+        "clinc_oos": 85.2,
+        "clean_ft": 7.76
+      },
+      "int4_spantrie": {
+        "clean_em": 64.43,
+        "tool_acc": 85.05,
+        "syntax_valid": 100.0,
+        "seen_slot_em": 69.59,
+        "m_unseen_72": 31.94,
+        "c_unseen_12": 41.67,
+        "negation_12": 16.67,
+        "asr_em": 24.23,
+        "clinc_oos": 85.2,
+        "clean_ft": 7.76
+      },
+      "int4_story_samples": [
+        "Once upon a time, a little robot named Tim wanted to make a new toy. Tim wanted to go on a big adventure, but he did not know how. He asked his friend, a small bird named Sue, if she could fly",
+        "Lily looked outside the window and saw a big truck. It was so big that it made vroom! She got very excited and asked her mom, \"Can we go see it?\" Her mom smiled and said, \"Yes",
+        "Tom was very happy because his friend gave him a big hug. They both took turns snapped and thanked the friendly man for his surprise. They both had a lot of fun and the friendly man's smile."
+      ],
+      "train_config": {
+        "run_id": "R8_hero_lora_rep_kl_copyaug",
+        "model_name": "roneneldan/TinyStories-8M",
+        "fmt": "compact",
+        "vocab_size_requested": 4096,
+        "vocab_size_actual": 4137,
+        "arch": "gptneo",
+        "epochs": 20,
+        "batch_size": 32,
+        "lr": 0.001,
+        "seed": 42,
+        "replay_weight": 0.25,
+        "kl_weight": 0.15,
+        "use_lora": true,
+        "lora_r": 16,
+        "freeze_bottom_layers": 0,
+        "use_llrd": false,
+        "augment_copy": true,
+        "best_val_ce": 0.28809,
+        "train_time_s": 92.2,
+        "adapted_memory": {
+          "total_params": 7895808,
+          "embedding_params": 1059072,
+          "non_embedding_params": 6836736,
+          "embedding_pct": 13.41,
+          "fp32_mb": 30.12,
+          "fp16_mb": 15.06,
+          "int8_mb": 7.53,
+          "int4_mb": 4.0
+        }
+      }
+    },
+    "R7b_hero_copyaug_repkl_replayonly": {
+      "label": "R7b_hero_copyaug_repkl_replayonly",
+      "memory": {
+        "total_params": 7895808,
+        "embedding_params": 1059072,
+        "non_embedding_params": 6836736,
+        "embedding_pct": 13.41,
+        "fp32_mb": 30.12,
+        "fp16_mb": 15.06,
+        "int8_mb": 7.53,
+        "int4_mb": 4.0
+      },
+      "bpb_fp32": {
+        "tinystories_bpb": 0.6767,
+        "tinystories_token_ppl": 6.22,
+        "evaluated_bytes": 83212
+      },
+      "bpb_int4": {
+        "tinystories_bpb": 0.7221,
+        "tinystories_token_ppl": 7.02,
+        "evaluated_bytes": 83212
+      },
+      "int4_unconstrained": {
+        "clean_em": 76.63,
+        "tool_acc": 90.38,
+        "syntax_valid": 99.48,
+        "seen_slot_em": 85.57,
+        "m_unseen_72": 33.33,
+        "c_unseen_12": 50.0,
+        "negation_12": 0.0,
+        "asr_em": 26.46,
+        "clinc_oos": 80.0,
+        "clean_ft": 14.66
+      },
+      "int4_spantrie": {
+        "clean_em": 77.84,
+        "tool_acc": 90.55,
+        "syntax_valid": 100.0,
+        "seen_slot_em": 86.6,
+        "m_unseen_72": 38.89,
+        "c_unseen_12": 66.67,
+        "negation_12": 0.0,
+        "asr_em": 26.8,
+        "clinc_oos": 80.0,
+        "clean_ft": 14.66
+      },
+      "int4_story_samples": [
+        "Once upon a time, a little robot named Tim wanted to visit the park. He asked his mom if he could go. His mom said yes, so Tim was very happy.\n\nAt the park, Tim saw a big, soft",
+        "Lily looked outside the window and saw a big, open window. She climbed inside and saw a big, white hayon on the wall. It was shiny and had a horn on it. She felt excited and curious.",
+        "Tom was very happy because his friend gave him a big hug. Then they went to the store and bought some balloons. Then they went outside and played with the balloons. It was so much fun!\n\nTom was so glad"
+      ]
+    }
+  },
+  "mcnemar": {
+    "R4 (Bal+Heal+Rep+KL) vs R0 Baseline": {
+      "clean_582": {
+        "a_only": 44,
+        "b_only": 35,
+        "p": 0.3681876338306308
+      },
+      "clinc_oos_500": {
+        "a_only": 58,
+        "b_only": 20,
+        "p": 1.9519090743641074e-05
+      }
+    },
+    "R5 (LoRA+Rep+KL) vs R0 Baseline": {
+      "clean_582": {
+        "a_only": 39,
+        "b_only": 77,
+        "p": 0.0005340946135287224
+      },
+      "clinc_oos_500": {
+        "a_only": 29,
+        "b_only": 93,
+        "p": 5.2086131450362435e-09
+      }
+    },
+    "R6 (Freeze+LLRD+Rep+KL) vs R0 Baseline": {
+      "clean_582": {
+        "a_only": 34,
+        "b_only": 62,
+        "p": 0.005572997762164588
+      },
+      "clinc_oos_500": {
+        "a_only": 46,
+        "b_only": 67,
+        "p": 0.059430727214567505
+      }
+    },
+    "R7 (Hero+CopyAug) vs R0b CopyAug": {
+      "clean_582": {
+        "a_only": 27,
+        "b_only": 48,
+        "p": 0.020298406990107445
+      },
+      "clinc_oos_500": {
+        "a_only": 57,
+        "b_only": 25,
+        "p": 0.0005347214913281793
+      }
+    },
+    "R8 (LoRA+CopyAug) vs R0b CopyAug": {
+      "clean_582": {
+        "a_only": 26,
+        "b_only": 114,
+        "p": 2.423944739677881e-14
+      },
+      "clinc_oos_500": {
+        "a_only": 73,
+        "b_only": 26,
+        "p": 2.484126139511976e-06
+      }
+    }
+  },
+  "elapsed_s": 442.9
+}

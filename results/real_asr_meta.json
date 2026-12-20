@@ -1,0 +1,9 @@
+{
+  "tts_engine": "Kokoro-82M (4 voices)",
+  "asr_engine": "faster-whisper (small.en)",
+  "n": 582,
+  "wer_clean_pct": 7.38,
+  "cer_clean_pct": 4.29,
+  "wer_noisy_pct": 10.84,
+  "cer_noisy_pct": 5.88
+}

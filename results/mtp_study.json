@@ -1,0 +1,930 @@
+{
+  "8m_compact_v4096_mtp3_s42": {
+    "run_id": "8m_compact_v4096_mtp3_s42",
+    "backbone_int4_mb": 4.0,
+    "mtp_total_int4_mb": 4.4,
+    "mtp_overhead_int4_mb": 0.4,
+    "clean_unconstrained": {
+      "accuracy": {
+        "overall": {
+          "syntax_valid": 99.66,
+          "tool_acc": 85.91,
+          "arg_em": 78.87,
+          "arg_f1": 80.6,
+          "exact_match": 70.62,
+          "false_trigger": 5.5,
+          "false_abstention": 0.52
+        },
+        "by_slice": {
+          "multi_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 88.0,
+            "arg_em": 44.0,
+            "arg_f1": 60.14,
+            "exact_match": 40.0,
+            "false_trigger": 0.0,
+            "false_abstention": 0.0
+          },
+          "no_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 87.5,
+            "arg_em": 95.5,
+            "arg_f1": 95.5,
+            "exact_match": 83.0,
+            "false_trigger": 0.0,
+            "false_abstention": 1.5
+          },
+          "no_tool": {
+            "syntax_valid": 100.0,
+            "tool_acc": 72.41,
+            "arg_em": 81.9,
+            "arg_f1": 81.9,
+            "exact_match": 72.41,
+            "false_trigger": 27.59,
+            "false_abstention": 0.0
+          },
+          "single_arg": {
+            "syntax_valid": 99.07,
+            "tool_acc": 91.2,
+            "arg_em": 69.91,
+            "arg_f1": 70.83,
+            "exact_match": 65.28,
+            "false_trigger": 0.0,
+            "false_abstention": 0.0
+          }
+        },
+        "error_taxonomy": {
+          "correct": 411,
+          "extra_arg": 14,
+          "wrong_arg_value": 42,
+          "missing_arg": 24,
+          "wrong_tool": 45,
+          "false_trigger": 32,
+          "syntax_error": 2,
+          "false_abstention": 3,
+          "wrong_arg_key": 9
+        },
+        "m_unseen_em": 9.72,
+        "seen_slot_em": 79.38
+      },
+      "efficiency": {
+        "avg_output_tokens": 8.68,
+        "avg_mtp_total_passes": 3.76,
+        "avg_verify_passes": 2.76,
+        "avg_draft_calls": 7.39,
+        "total_pass_speedup": 2.308,
+        "decode_only_speedup": 2.781,
+        "mean_tokens_per_verify": 2.781,
+        "accept_rate_by_k_pct": [
+          86.7,
+          76.2,
+          66.3
+        ],
+        "std_psram_mb_per_cmd": 34.74,
+        "mtp_psram_mb_per_cmd": 16.03,
+        "psram_traffic_speedup": 2.166,
+        "psram_speedup_heads_in_sram": 2.308,
+        "gpu_ms_per_cmd_spec": 13.7,
+        "gpu_ms_per_cmd_std": 24.74,
+        "bit_exact_verified": "582/582",
+        "by_slice_speedup": {
+          "multi_arg": {
+            "avg_tokens": 14.44,
+            "avg_mtp_passes": 6.28,
+            "pass_speedup": 2.299
+          },
+          "no_arg": {
+            "avg_tokens": 7.1,
+            "avg_mtp_passes": 3.06,
+            "pass_speedup": 2.316
+          },
+          "no_tool": {
+            "avg_tokens": 4.97,
+            "avg_mtp_passes": 2.72,
+            "pass_speedup": 1.832
+          },
+          "single_arg": {
+            "avg_tokens": 10.81,
+            "avg_mtp_passes": 4.39,
+            "pass_speedup": 2.463
+          }
+        }
+      }
+    },
+    "clean_spantrie": {
+      "accuracy": {
+        "overall": {
+          "syntax_valid": 100.0,
+          "tool_acc": 86.25,
+          "arg_em": 81.96,
+          "arg_f1": 83.89,
+          "exact_match": 73.71,
+          "false_trigger": 5.5,
+          "false_abstention": 0.52
+        },
+        "by_slice": {
+          "multi_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 88.0,
+            "arg_em": 48.0,
+            "arg_f1": 66.48,
+            "exact_match": 44.0,
+            "false_trigger": 0.0,
+            "false_abstention": 0.0
+          },
+          "no_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 87.5,
+            "arg_em": 95.5,
+            "arg_f1": 95.5,
+            "exact_match": 83.0,
+            "false_trigger": 0.0,
+            "false_abstention": 1.5
+          },
+          "no_tool": {
+            "syntax_valid": 100.0,
+            "tool_acc": 72.41,
+            "arg_em": 81.9,
+            "arg_f1": 81.9,
+            "exact_match": 72.41,
+            "false_trigger": 27.59,
+            "false_abstention": 0.0
+          },
+          "single_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 92.13,
+            "arg_em": 77.31,
+            "arg_f1": 78.24,
+            "exact_match": 72.69,
+            "false_trigger": 0.0,
+            "false_abstention": 0.0
+          }
+        },
+        "error_taxonomy": {
+          "correct": 429,
+          "extra_arg": 17,
+          "missing_arg": 24,
+          "wrong_tool": 45,
+          "wrong_arg_value": 24,
+          "false_trigger": 32,
+          "false_abstention": 3,
+          "wrong_arg_key": 8
+        },
+        "m_unseen_em": 27.78,
+        "seen_slot_em": 81.96
+      },
+      "efficiency": {
+        "avg_output_tokens": 8.64,
+        "avg_mtp_total_passes": 3.54,
+        "avg_verify_passes": 2.54,
+        "avg_draft_calls": 5.46,
+        "total_pass_speedup": 2.442,
+        "decode_only_speedup": 3.011,
+        "mean_tokens_per_verify": 3.011,
+        "accept_rate_by_k_pct": [
+          97.6,
+          88.9,
+          81.9
+        ],
+        "std_psram_mb_per_cmd": 34.56,
+        "mtp_psram_mb_per_cmd": 14.88,
+        "psram_traffic_speedup": 2.323,
+        "psram_speedup_heads_in_sram": 2.442,
+        "gpu_ms_per_cmd_spec": 12.81,
+        "gpu_ms_per_cmd_std": 24.85,
+        "bit_exact_verified": "582/582",
+        "by_slice_speedup": {
+          "multi_arg": {
+            "avg_tokens": 13.64,
+            "avg_mtp_passes": 5.0,
+            "pass_speedup": 2.728
+          },
+          "no_arg": {
+            "avg_tokens": 7.09,
+            "avg_mtp_passes": 3.06,
+            "pass_speedup": 2.322
+          },
+          "no_tool": {
+            "avg_tokens": 4.9,
+            "avg_mtp_passes": 2.59,
+            "pass_speedup": 1.893
+          },
+          "single_arg": {
+            "avg_tokens": 10.93,
+            "avg_mtp_passes": 4.16,
+            "pass_speedup": 2.628
+          }
+        }
+      }
+    },
+    "trie_forced_only_control": {
+      "avg_tokens": 8.64,
+      "avg_passes": 5.42,
+      "total_pass_speedup": 1.593,
+      "decode_only_speedup": 1.727
+    },
+    "asr_unconstrained_em": 30.76,
+    "asr_spantrie_em": 29.9,
+    "clinc_oos_em": 61.4,
+    "clinc_spantrie_pass_speedup": 1.984,
+    "curated_unconstrained_unseen_em": 0.0,
+    "curated_spantrie_unseen_em": 8.33,
+    "curated_spantrie_pass_speedup": 2.455
+  },
+  "8m_compact_v4096_copyaug_mtp3_s42": {
+    "run_id": "8m_compact_v4096_copyaug_mtp3_s42",
+    "backbone_int4_mb": 4.0,
+    "mtp_total_int4_mb": 4.4,
+    "mtp_overhead_int4_mb": 0.4,
+    "clean_unconstrained": {
+      "accuracy": {
+        "overall": {
+          "syntax_valid": 99.83,
+          "tool_acc": 91.58,
+          "arg_em": 83.51,
+          "arg_f1": 85.4,
+          "exact_match": 79.04,
+          "false_trigger": 1.55,
+          "false_abstention": 1.2
+        },
+        "by_slice": {
+          "multi_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 96.0,
+            "arg_em": 50.0,
+            "arg_f1": 69.33,
+            "exact_match": 50.0,
+            "false_trigger": 0.0,
+            "false_abstention": 2.0
+          },
+          "no_arg": {
+            "syntax_valid": 99.5,
+            "tool_acc": 89.0,
+            "arg_em": 90.0,
+            "arg_f1": 90.0,
+            "exact_match": 82.0,
+            "false_trigger": 0.0,
+            "false_abstention": 2.0
+          },
+          "no_tool": {
+            "syntax_valid": 100.0,
+            "tool_acc": 92.24,
+            "arg_em": 95.69,
+            "arg_f1": 95.69,
+            "exact_match": 92.24,
+            "false_trigger": 7.76,
+            "false_abstention": 0.0
+          },
+          "single_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 92.59,
+            "arg_em": 78.7,
+            "arg_f1": 79.32,
+            "exact_match": 75.93,
+            "false_trigger": 0.0,
+            "false_abstention": 0.93
+          }
+        },
+        "error_taxonomy": {
+          "correct": 460,
+          "extra_arg": 15,
+          "missing_arg": 19,
+          "false_abstention": 7,
+          "wrong_tool": 32,
+          "wrong_arg_value": 32,
+          "wrong_arg_key": 7,
+          "false_trigger": 9,
+          "syntax_error": 1
+        },
+        "m_unseen_em": 25.0,
+        "seen_slot_em": 88.14
+      },
+      "efficiency": {
+        "avg_output_tokens": 8.48,
+        "avg_mtp_total_passes": 3.54,
+        "avg_verify_passes": 2.54,
+        "avg_draft_calls": 6.66,
+        "total_pass_speedup": 2.395,
+        "decode_only_speedup": 2.943,
+        "mean_tokens_per_verify": 2.943,
+        "accept_rate_by_k_pct": [
+          91.9,
+          86.9,
+          80.2
+        ],
+        "std_psram_mb_per_cmd": 33.94,
+        "mtp_psram_mb_per_cmd": 15.06,
+        "psram_traffic_speedup": 2.254,
+        "psram_speedup_heads_in_sram": 2.395,
+        "gpu_ms_per_cmd_spec": 12.59,
+        "gpu_ms_per_cmd_std": 23.89,
+        "bit_exact_verified": "582/582",
+        "by_slice_speedup": {
+          "multi_arg": {
+            "avg_tokens": 14.02,
+            "avg_mtp_passes": 5.18,
+            "pass_speedup": 2.707
+          },
+          "no_arg": {
+            "avg_tokens": 7.29,
+            "avg_mtp_passes": 3.12,
+            "pass_speedup": 2.338
+          },
+          "no_tool": {
+            "avg_tokens": 3.49,
+            "avg_mtp_passes": 2.16,
+            "pass_speedup": 1.62
+          },
+          "single_arg": {
+            "avg_tokens": 10.99,
+            "avg_mtp_passes": 4.3,
+            "pass_speedup": 2.554
+          }
+        }
+      }
+    },
+    "clean_spantrie": {
+      "accuracy": {
+        "overall": {
+          "syntax_valid": 100.0,
+          "tool_acc": 91.75,
+          "arg_em": 85.22,
+          "arg_f1": 87.16,
+          "exact_match": 80.76,
+          "false_trigger": 1.55,
+          "false_abstention": 1.2
+        },
+        "by_slice": {
+          "multi_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 96.0,
+            "arg_em": 52.0,
+            "arg_f1": 70.53,
+            "exact_match": 52.0,
+            "false_trigger": 0.0,
+            "false_abstention": 2.0
+          },
+          "no_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 89.5,
+            "arg_em": 90.0,
+            "arg_f1": 90.0,
+            "exact_match": 82.0,
+            "false_trigger": 0.0,
+            "false_abstention": 2.0
+          },
+          "no_tool": {
+            "syntax_valid": 100.0,
+            "tool_acc": 92.24,
+            "arg_em": 95.69,
+            "arg_f1": 95.69,
+            "exact_match": 92.24,
+            "false_trigger": 7.76,
+            "false_abstention": 0.0
+          },
+          "single_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 92.59,
+            "arg_em": 82.87,
+            "arg_f1": 83.8,
+            "exact_match": 80.09,
+            "false_trigger": 0.0,
+            "false_abstention": 0.93
+          }
+        },
+        "error_taxonomy": {
+          "correct": 470,
+          "extra_arg": 22,
+          "missing_arg": 17,
+          "false_abstention": 7,
+          "wrong_tool": 32,
+          "wrong_arg_key": 8,
+          "false_trigger": 9,
+          "wrong_arg_value": 17
+        },
+        "m_unseen_em": 37.5,
+        "seen_slot_em": 88.66
+      },
+      "efficiency": {
+        "avg_output_tokens": 8.52,
+        "avg_mtp_total_passes": 3.46,
+        "avg_verify_passes": 2.46,
+        "avg_draft_calls": 5.22,
+        "total_pass_speedup": 2.463,
+        "decode_only_speedup": 3.058,
+        "mean_tokens_per_verify": 3.058,
+        "accept_rate_by_k_pct": [
+          97.1,
+          94.6,
+          90.5
+        ],
+        "std_psram_mb_per_cmd": 34.08,
+        "mtp_psram_mb_per_cmd": 14.53,
+        "psram_traffic_speedup": 2.345,
+        "psram_speedup_heads_in_sram": 2.463,
+        "gpu_ms_per_cmd_spec": 12.47,
+        "gpu_ms_per_cmd_std": 24.34,
+        "bit_exact_verified": "582/582",
+        "by_slice_speedup": {
+          "multi_arg": {
+            "avg_tokens": 13.98,
+            "avg_mtp_passes": 4.86,
+            "pass_speedup": 2.877
+          },
+          "no_arg": {
+            "avg_tokens": 7.31,
+            "avg_mtp_passes": 3.1,
+            "pass_speedup": 2.358
+          },
+          "no_tool": {
+            "avg_tokens": 3.53,
+            "avg_mtp_passes": 2.15,
+            "pass_speedup": 1.643
+          },
+          "single_arg": {
+            "avg_tokens": 11.06,
+            "avg_mtp_passes": 4.17,
+            "pass_speedup": 2.65
+          }
+        }
+      }
+    },
+    "trie_forced_only_control": {
+      "avg_tokens": 8.52,
+      "avg_passes": 5.34,
+      "total_pass_speedup": 1.597,
+      "decode_only_speedup": 1.734
+    },
+    "asr_unconstrained_em": 24.05,
+    "asr_spantrie_em": 24.05,
+    "clinc_oos_em": 86.4,
+    "clinc_spantrie_pass_speedup": 1.779,
+    "curated_unconstrained_unseen_em": 16.67,
+    "curated_spantrie_unseen_em": 50.0,
+    "curated_spantrie_pass_speedup": 2.688
+  },
+  "8m_compact_v4096_copyaug_frozen_mtp3_s42": {
+    "run_id": "8m_compact_v4096_copyaug_frozen_mtp3_s42",
+    "backbone_int4_mb": 4.0,
+    "mtp_total_int4_mb": 4.4,
+    "mtp_overhead_int4_mb": 0.4,
+    "clean_unconstrained": {
+      "accuracy": {
+        "overall": {
+          "syntax_valid": 99.14,
+          "tool_acc": 90.21,
+          "arg_em": 81.79,
+          "arg_f1": 83.68,
+          "exact_match": 77.49,
+          "false_trigger": 3.26,
+          "false_abstention": 0.52
+        },
+        "by_slice": {
+          "multi_arg": {
+            "syntax_valid": 98.0,
+            "tool_acc": 94.0,
+            "arg_em": 50.0,
+            "arg_f1": 66.73,
+            "exact_match": 48.0,
+            "false_trigger": 0.0,
+            "false_abstention": 0.0
+          },
+          "no_arg": {
+            "syntax_valid": 99.5,
+            "tool_acc": 88.0,
+            "arg_em": 91.5,
+            "arg_f1": 91.5,
+            "exact_match": 83.5,
+            "false_trigger": 0.0,
+            "false_abstention": 1.5
+          },
+          "no_tool": {
+            "syntax_valid": 97.41,
+            "tool_acc": 83.62,
+            "arg_em": 85.34,
+            "arg_f1": 85.34,
+            "exact_match": 83.62,
+            "false_trigger": 16.38,
+            "false_abstention": 0.0
+          },
+          "single_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 94.91,
+            "arg_em": 78.24,
+            "arg_f1": 79.48,
+            "exact_match": 75.46,
+            "false_trigger": 0.0,
+            "false_abstention": 0.0
+          }
+        },
+        "error_taxonomy": {
+          "correct": 451,
+          "extra_arg": 14,
+          "missing_arg": 27,
+          "wrong_tool": 33,
+          "false_trigger": 16,
+          "wrong_arg_value": 27,
+          "wrong_arg_key": 6,
+          "syntax_error": 5,
+          "false_abstention": 3
+        },
+        "m_unseen_em": 37.5,
+        "seen_slot_em": 82.47
+      },
+      "efficiency": {
+        "avg_output_tokens": 8.63,
+        "avg_mtp_total_passes": 3.73,
+        "avg_verify_passes": 2.73,
+        "avg_draft_calls": 7.28,
+        "total_pass_speedup": 2.311,
+        "decode_only_speedup": 2.79,
+        "mean_tokens_per_verify": 2.79,
+        "accept_rate_by_k_pct": [
+          86.7,
+          78.0,
+          68.7
+        ],
+        "std_psram_mb_per_cmd": 34.51,
+        "mtp_psram_mb_per_cmd": 15.9,
+        "psram_traffic_speedup": 2.17,
+        "psram_speedup_heads_in_sram": 2.311,
+        "gpu_ms_per_cmd_spec": 13.09,
+        "gpu_ms_per_cmd_std": 24.12,
+        "bit_exact_verified": "582/582",
+        "by_slice_speedup": {
+          "multi_arg": {
+            "avg_tokens": 14.12,
+            "avg_mtp_passes": 5.68,
+            "pass_speedup": 2.486
+          },
+          "no_arg": {
+            "avg_tokens": 7.29,
+            "avg_mtp_passes": 3.17,
+            "pass_speedup": 2.302
+          },
+          "no_tool": {
+            "avg_tokens": 4.25,
+            "avg_mtp_passes": 2.56,
+            "pass_speedup": 1.66
+          },
+          "single_arg": {
+            "avg_tokens": 10.95,
+            "avg_mtp_passes": 4.44,
+            "pass_speedup": 2.466
+          }
+        }
+      }
+    },
+    "clean_spantrie": {
+      "accuracy": {
+        "overall": {
+          "syntax_valid": 100.0,
+          "tool_acc": 90.55,
+          "arg_em": 84.02,
+          "arg_f1": 85.94,
+          "exact_match": 79.21,
+          "false_trigger": 3.26,
+          "false_abstention": 0.52
+        },
+        "by_slice": {
+          "multi_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 96.0,
+            "arg_em": 54.0,
+            "arg_f1": 71.0,
+            "exact_match": 52.0,
+            "false_trigger": 0.0,
+            "false_abstention": 0.0
+          },
+          "no_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 88.5,
+            "arg_em": 91.5,
+            "arg_f1": 91.5,
+            "exact_match": 83.5,
+            "false_trigger": 0.0,
+            "false_abstention": 1.5
+          },
+          "no_tool": {
+            "syntax_valid": 100.0,
+            "tool_acc": 83.62,
+            "arg_em": 87.93,
+            "arg_f1": 87.93,
+            "exact_match": 83.62,
+            "false_trigger": 16.38,
+            "false_abstention": 0.0
+          },
+          "single_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 94.91,
+            "arg_em": 81.94,
+            "arg_f1": 83.18,
+            "exact_match": 79.17,
+            "false_trigger": 0.0,
+            "false_abstention": 0.0
+          }
+        },
+        "error_taxonomy": {
+          "correct": 461,
+          "extra_arg": 16,
+          "missing_arg": 29,
+          "wrong_tool": 33,
+          "false_trigger": 19,
+          "wrong_arg_key": 5,
+          "wrong_arg_value": 16,
+          "false_abstention": 3
+        },
+        "m_unseen_em": 48.61,
+        "seen_slot_em": 83.51
+      },
+      "efficiency": {
+        "avg_output_tokens": 8.68,
+        "avg_mtp_total_passes": 3.56,
+        "avg_verify_passes": 2.56,
+        "avg_draft_calls": 5.49,
+        "total_pass_speedup": 2.44,
+        "decode_only_speedup": 3.003,
+        "mean_tokens_per_verify": 3.003,
+        "accept_rate_by_k_pct": [
+          96.5,
+          90.2,
+          82.5
+        ],
+        "std_psram_mb_per_cmd": 34.73,
+        "mtp_psram_mb_per_cmd": 14.96,
+        "psram_traffic_speedup": 2.321,
+        "psram_speedup_heads_in_sram": 2.44,
+        "gpu_ms_per_cmd_spec": 12.62,
+        "gpu_ms_per_cmd_std": 25.22,
+        "bit_exact_verified": "582/582",
+        "by_slice_speedup": {
+          "multi_arg": {
+            "avg_tokens": 14.42,
+            "avg_mtp_passes": 5.24,
+            "pass_speedup": 2.752
+          },
+          "no_arg": {
+            "avg_tokens": 7.36,
+            "avg_mtp_passes": 3.17,
+            "pass_speedup": 2.322
+          },
+          "no_tool": {
+            "avg_tokens": 4.34,
+            "avg_mtp_passes": 2.43,
+            "pass_speedup": 1.787
+          },
+          "single_arg": {
+            "avg_tokens": 10.91,
+            "avg_mtp_passes": 4.13,
+            "pass_speedup": 2.638
+          }
+        }
+      }
+    },
+    "trie_forced_only_control": {
+      "avg_tokens": 8.68,
+      "avg_passes": 5.42,
+      "total_pass_speedup": 1.603,
+      "decode_only_speedup": 1.739
+    },
+    "asr_unconstrained_em": 23.54,
+    "asr_spantrie_em": 24.23,
+    "clinc_oos_em": 69.8,
+    "clinc_spantrie_pass_speedup": 2.011,
+    "curated_unconstrained_unseen_em": 25.0,
+    "curated_spantrie_unseen_em": 58.33,
+    "curated_spantrie_pass_speedup": 2.573
+  },
+  "1m_compact_v2048_mtp3_s42": {
+    "run_id": "1m_compact_v2048_mtp3_s42",
+    "backbone_int4_mb": 0.336,
+    "mtp_total_int4_mb": 0.361,
+    "mtp_overhead_int4_mb": 0.025,
+    "clean_unconstrained": {
+      "accuracy": {
+        "overall": {
+          "syntax_valid": 99.14,
+          "tool_acc": 91.24,
+          "arg_em": 81.27,
+          "arg_f1": 83.63,
+          "exact_match": 76.63,
+          "false_trigger": 0.86,
+          "false_abstention": 1.72
+        },
+        "by_slice": {
+          "multi_arg": {
+            "syntax_valid": 98.0,
+            "tool_acc": 94.0,
+            "arg_em": 40.0,
+            "arg_f1": 64.73,
+            "exact_match": 38.0,
+            "false_trigger": 0.0,
+            "false_abstention": 2.0
+          },
+          "no_arg": {
+            "syntax_valid": 99.0,
+            "tool_acc": 87.5,
+            "arg_em": 94.5,
+            "arg_f1": 94.5,
+            "exact_match": 83.5,
+            "false_trigger": 0.0,
+            "false_abstention": 1.5
+          },
+          "no_tool": {
+            "syntax_valid": 100.0,
+            "tool_acc": 95.69,
+            "arg_em": 96.55,
+            "arg_f1": 96.55,
+            "exact_match": 95.69,
+            "false_trigger": 4.31,
+            "false_abstention": 0.0
+          },
+          "single_arg": {
+            "syntax_valid": 99.07,
+            "tool_acc": 91.67,
+            "arg_em": 70.37,
+            "arg_f1": 70.99,
+            "exact_match": 68.98,
+            "false_trigger": 0.0,
+            "false_abstention": 2.78
+          }
+        },
+        "error_taxonomy": {
+          "correct": 446,
+          "extra_arg": 12,
+          "syntax_error": 5,
+          "wrong_arg_key": 5,
+          "missing_arg": 26,
+          "wrong_tool": 31,
+          "false_abstention": 10,
+          "wrong_arg_value": 42,
+          "false_trigger": 5
+        },
+        "m_unseen_em": 6.94,
+        "seen_slot_em": 84.02
+      },
+      "efficiency": {
+        "avg_output_tokens": 8.21,
+        "avg_mtp_total_passes": 3.55,
+        "avg_verify_passes": 2.55,
+        "avg_draft_calls": 6.75,
+        "total_pass_speedup": 2.31,
+        "decode_only_speedup": 2.823,
+        "mean_tokens_per_verify": 2.823,
+        "accept_rate_by_k_pct": [
+          87.2,
+          80.7,
+          71.5
+        ],
+        "std_psram_mb_per_cmd": 2.76,
+        "mtp_psram_mb_per_cmd": 1.25,
+        "psram_traffic_speedup": 2.21,
+        "psram_speedup_heads_in_sram": 2.31,
+        "gpu_ms_per_cmd_spec": 12.6,
+        "gpu_ms_per_cmd_std": 22.63,
+        "bit_exact_verified": "582/582",
+        "by_slice_speedup": {
+          "multi_arg": {
+            "avg_tokens": 13.58,
+            "avg_mtp_passes": 5.66,
+            "pass_speedup": 2.399
+          },
+          "no_arg": {
+            "avg_tokens": 7.14,
+            "avg_mtp_passes": 3.07,
+            "pass_speedup": 2.327
+          },
+          "no_tool": {
+            "avg_tokens": 3.39,
+            "avg_mtp_passes": 2.13,
+            "pass_speedup": 1.591
+          },
+          "single_arg": {
+            "avg_tokens": 10.55,
+            "avg_mtp_passes": 4.28,
+            "pass_speedup": 2.464
+          }
+        }
+      }
+    },
+    "clean_spantrie": {
+      "accuracy": {
+        "overall": {
+          "syntax_valid": 100.0,
+          "tool_acc": 92.1,
+          "arg_em": 84.71,
+          "arg_f1": 87.08,
+          "exact_match": 79.73,
+          "false_trigger": 0.86,
+          "false_abstention": 1.72
+        },
+        "by_slice": {
+          "multi_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 96.0,
+            "arg_em": 44.0,
+            "arg_f1": 68.93,
+            "exact_match": 42.0,
+            "false_trigger": 0.0,
+            "false_abstention": 2.0
+          },
+          "no_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 88.5,
+            "arg_em": 94.5,
+            "arg_f1": 94.5,
+            "exact_match": 83.5,
+            "false_trigger": 0.0,
+            "false_abstention": 1.5
+          },
+          "no_tool": {
+            "syntax_valid": 100.0,
+            "tool_acc": 95.69,
+            "arg_em": 96.55,
+            "arg_f1": 96.55,
+            "exact_match": 95.69,
+            "false_trigger": 4.31,
+            "false_abstention": 0.0
+          },
+          "single_arg": {
+            "syntax_valid": 100.0,
+            "tool_acc": 92.59,
+            "arg_em": 78.7,
+            "arg_f1": 79.32,
+            "exact_match": 76.39,
+            "false_trigger": 0.0,
+            "false_abstention": 2.78
+          }
+        },
+        "error_taxonomy": {
+          "correct": 464,
+          "extra_arg": 13,
+          "wrong_arg_key": 11,
+          "missing_arg": 24,
+          "wrong_tool": 31,
+          "false_abstention": 10,
+          "wrong_arg_value": 24,
+          "false_trigger": 5
+        },
+        "m_unseen_em": 29.17,
+        "seen_slot_em": 85.05
+      },
+      "efficiency": {
+        "avg_output_tokens": 8.2,
+        "avg_mtp_total_passes": 3.4,
+        "avg_verify_passes": 2.4,
+        "avg_draft_calls": 5.12,
+        "total_pass_speedup": 2.411,
+        "decode_only_speedup": 2.998,
+        "mean_tokens_per_verify": 2.998,
+        "accept_rate_by_k_pct": [
+          96.4,
+          92.0,
+          85.7
+        ],
+        "std_psram_mb_per_cmd": 2.76,
+        "mtp_psram_mb_per_cmd": 1.18,
+        "psram_traffic_speedup": 2.327,
+        "psram_speedup_heads_in_sram": 2.411,
+        "gpu_ms_per_cmd_spec": 11.92,
+        "gpu_ms_per_cmd_std": 23.32,
+        "bit_exact_verified": "582/582",
+        "by_slice_speedup": {
+          "multi_arg": {
+            "avg_tokens": 13.62,
+            "avg_mtp_passes": 5.08,
+            "pass_speedup": 2.681
+          },
+          "no_arg": {
+            "avg_tokens": 7.13,
+            "avg_mtp_passes": 3.06,
+            "pass_speedup": 2.33
+          },
+          "no_tool": {
+            "avg_tokens": 3.39,
+            "avg_mtp_passes": 2.14,
+            "pass_speedup": 1.585
+          },
+          "single_arg": {
+            "avg_tokens": 10.52,
+            "avg_mtp_passes": 4.01,
+            "pass_speedup": 2.625
+          }
+        }
+      }
+    },
+    "trie_forced_only_control": {
+      "avg_tokens": 8.2,
+      "avg_passes": 5.13,
+      "total_pass_speedup": 1.6,
+      "decode_only_speedup": 1.745
+    },
+    "asr_unconstrained_em": 36.94,
+    "asr_spantrie_em": 36.94,
+    "clinc_oos_em": 88.4,
+    "clinc_spantrie_pass_speedup": 1.672,
+    "curated_unconstrained_unseen_em": 0.0,
+    "curated_spantrie_unseen_em": 0.0,
+    "curated_spantrie_pass_speedup": 2.463
+  }
+}

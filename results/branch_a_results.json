@@ -1,0 +1,1774 @@
+{
+  "runs": {
+    "A1_1m_stage2_v2048_s42": {
+      "id": "A1_1m_stage2_v2048_s42",
+      "branch": "BranchA-Scaling",
+      "scale": "1M",
+      "description": "1M 2k Stage 2 (Bal+Heal+Rep+KL)",
+      "params_m": 0.66,
+      "int4_mb": 0.336,
+      "clean_em_free": 63.23,
+      "clean_em_trie": 70.27,
+      "tool_acc": 84.19,
+      "multi_arg_em": 52.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 42.0,
+          "arg_f1": 55.13,
+          "exact_match": 42.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 96.5,
+          "tool_acc": 76.5,
+          "arg_em": 84.5,
+          "arg_f1": 84.5,
+          "exact_match": 68.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 96.55,
+          "tool_acc": 76.72,
+          "arg_em": 82.76,
+          "arg_f1": 82.76,
+          "exact_match": 76.72,
+          "false_trigger": 23.28,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 97.69,
+          "tool_acc": 88.43,
+          "arg_em": 60.19,
+          "arg_f1": 60.8,
+          "exact_match": 56.48,
+          "false_trigger": 0.0,
+          "false_abstention": 0.93
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 52.0,
+          "arg_f1": 67.13,
+          "exact_match": 52.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 79.5,
+          "arg_em": 87.0,
+          "arg_f1": 87.0,
+          "exact_match": 70.5,
+          "false_trigger": 0.0,
+          "false_abstention": 2.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 76.72,
+          "arg_em": 82.76,
+          "arg_f1": 82.76,
+          "exact_match": 76.72,
+          "false_trigger": 23.28,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 90.28,
+          "arg_em": 75.0,
+          "arg_f1": 75.93,
+          "exact_match": 70.83,
+          "false_trigger": 0.0,
+          "false_abstention": 0.93
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 409,
+        "wrong_tool": 58,
+        "extra_arg": 27,
+        "missing_arg": 21,
+        "false_trigger": 27,
+        "wrong_arg_value": 22,
+        "false_abstention": 7,
+        "wrong_arg_key": 11
+      },
+      "m_un72_trie": 30.56,
+      "c_un12_trie": 25.0,
+      "synth_noise_em": 33.16,
+      "negation_12": 0.0,
+      "clinc_oos": 77.4,
+      "bpb_fp32": 1.238,
+      "bpb_int4": 1.332,
+      "mtp_pass_speedup": null,
+      "mtp_decode_speedup": null,
+      "bit_exact": null,
+      "status": "CANDIDATE"
+    },
+    "A1_1m_stage2_mtp3_v2048_s42": {
+      "id": "A1_1m_stage2_mtp3_v2048_s42",
+      "branch": "BranchA-Scaling",
+      "scale": "1M",
+      "description": "1M 2k Stage 2 + Joint MTP-3",
+      "params_m": 0.71,
+      "int4_mb": 0.361,
+      "clean_em_free": 65.64,
+      "clean_em_trie": 70.79,
+      "tool_acc": 87.11,
+      "multi_arg_em": 40.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 96.0,
+          "tool_acc": 90.0,
+          "arg_em": 28.0,
+          "arg_f1": 55.33,
+          "exact_match": 28.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 97.0,
+          "tool_acc": 79.5,
+          "arg_em": 86.0,
+          "arg_f1": 86.0,
+          "exact_match": 71.5,
+          "false_trigger": 0.0,
+          "false_abstention": 3.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 98.28,
+          "tool_acc": 87.93,
+          "arg_em": 93.97,
+          "arg_f1": 93.97,
+          "exact_match": 87.93,
+          "false_trigger": 12.07,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 97.69,
+          "tool_acc": 88.43,
+          "arg_em": 58.8,
+          "arg_f1": 60.34,
+          "exact_match": 56.94,
+          "false_trigger": 0.0,
+          "false_abstention": 1.39
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 40.0,
+          "arg_f1": 65.87,
+          "exact_match": 40.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 81.0,
+          "arg_em": 87.5,
+          "arg_f1": 87.5,
+          "exact_match": 72.0,
+          "false_trigger": 0.0,
+          "false_abstention": 3.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 88.79,
+          "arg_em": 95.69,
+          "arg_f1": 95.69,
+          "exact_match": 88.79,
+          "false_trigger": 11.21,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 90.28,
+          "arg_em": 70.37,
+          "arg_f1": 72.84,
+          "exact_match": 67.13,
+          "false_trigger": 0.0,
+          "false_abstention": 1.39
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 412,
+        "extra_arg": 29,
+        "false_abstention": 10,
+        "wrong_arg_value": 23,
+        "missing_arg": 23,
+        "false_trigger": 13,
+        "wrong_tool": 52,
+        "wrong_arg_key": 20
+      },
+      "m_un72_trie": 22.22,
+      "c_un12_trie": 16.67,
+      "synth_noise_em": 34.71,
+      "negation_12": 0.0,
+      "clinc_oos": 84.4,
+      "bpb_fp32": 1.258,
+      "bpb_int4": 1.342,
+      "mtp_pass_speedup": 2.398,
+      "mtp_decode_speedup": 2.969,
+      "bit_exact": "582/582",
+      "status": "CANDIDATE"
+    },
+    "A1_3m_stage2_v2048_s42": {
+      "id": "A1_3m_stage2_v2048_s42",
+      "branch": "BranchA-Scaling",
+      "scale": "3M",
+      "description": "3M 2k Stage 2 (Bal+Heal+Rep+KL)",
+      "params_m": 2.11,
+      "int4_mb": 1.07,
+      "clean_em_free": 73.54,
+      "clean_em_trie": 75.77,
+      "tool_acc": 90.21,
+      "multi_arg_em": 46.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 42.0,
+          "arg_f1": 63.13,
+          "exact_match": 42.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 99.5,
+          "tool_acc": 84.5,
+          "arg_em": 88.5,
+          "arg_f1": 88.5,
+          "exact_match": 76.5,
+          "false_trigger": 0.0,
+          "false_abstention": 2.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 88.79,
+          "arg_em": 93.1,
+          "arg_f1": 93.1,
+          "exact_match": 88.79,
+          "false_trigger": 11.21,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 97.69,
+          "tool_acc": 92.13,
+          "arg_em": 71.76,
+          "arg_f1": 72.69,
+          "exact_match": 69.91,
+          "false_trigger": 0.0,
+          "false_abstention": 0.93
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 46.0,
+          "arg_f1": 70.4,
+          "exact_match": 46.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 85.0,
+          "arg_em": 89.0,
+          "arg_f1": 89.0,
+          "exact_match": 77.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 88.79,
+          "arg_em": 93.1,
+          "arg_f1": 93.1,
+          "exact_match": 88.79,
+          "false_trigger": 11.21,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.98,
+          "arg_em": 76.39,
+          "arg_f1": 78.55,
+          "exact_match": 74.54,
+          "false_trigger": 0.0,
+          "false_abstention": 0.93
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 441,
+        "wrong_arg_key": 12,
+        "extra_arg": 31,
+        "false_abstention": 7,
+        "missing_arg": 15,
+        "wrong_tool": 37,
+        "wrong_arg_value": 26,
+        "false_trigger": 13
+      },
+      "m_un72_trie": 29.17,
+      "c_un12_trie": 25.0,
+      "synth_noise_em": 34.54,
+      "negation_12": 0.0,
+      "clinc_oos": 83.6,
+      "bpb_fp32": 0.971,
+      "bpb_int4": 1.058,
+      "mtp_pass_speedup": null,
+      "mtp_decode_speedup": null,
+      "bit_exact": null,
+      "status": "PROMOTED"
+    },
+    "A1_3m_stage2_mtp3_v2048_s42": {
+      "id": "A1_3m_stage2_mtp3_v2048_s42",
+      "branch": "BranchA-Scaling",
+      "scale": "3M",
+      "description": "3M 2k Stage 2 + Joint MTP-3",
+      "params_m": 2.31,
+      "int4_mb": 1.171,
+      "clean_em_free": 69.76,
+      "clean_em_trie": 73.71,
+      "tool_acc": 87.8,
+      "multi_arg_em": 58.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 90.0,
+          "tool_acc": 88.0,
+          "arg_em": 48.0,
+          "arg_f1": 62.47,
+          "exact_match": 48.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 98.0,
+          "tool_acc": 83.0,
+          "arg_em": 77.5,
+          "arg_f1": 77.5,
+          "exact_match": 67.5,
+          "false_trigger": 0.0,
+          "false_abstention": 1.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 98.28,
+          "tool_acc": 85.34,
+          "arg_em": 86.21,
+          "arg_f1": 86.21,
+          "exact_match": 85.34,
+          "false_trigger": 14.66,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 98.15,
+          "tool_acc": 89.35,
+          "arg_em": 71.76,
+          "arg_f1": 72.69,
+          "exact_match": 68.52,
+          "false_trigger": 0.0,
+          "false_abstention": 0.93
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 58.0,
+          "arg_f1": 72.98,
+          "exact_match": 58.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 83.5,
+          "arg_em": 78.0,
+          "arg_f1": 78.0,
+          "exact_match": 67.5,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 86.21,
+          "arg_em": 87.07,
+          "arg_f1": 87.07,
+          "exact_match": 86.21,
+          "false_trigger": 13.79,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 90.28,
+          "arg_em": 80.56,
+          "arg_f1": 83.02,
+          "exact_match": 76.39,
+          "false_trigger": 0.0,
+          "false_abstention": 0.93
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 429,
+        "wrong_tool": 49,
+        "extra_arg": 48,
+        "missing_arg": 10,
+        "false_trigger": 16,
+        "wrong_arg_value": 16,
+        "wrong_arg_key": 8,
+        "false_abstention": 6
+      },
+      "m_un72_trie": 37.5,
+      "c_un12_trie": 8.33,
+      "synth_noise_em": 31.27,
+      "negation_12": 0.0,
+      "clinc_oos": 71.8,
+      "bpb_fp32": 0.957,
+      "bpb_int4": 1.043,
+      "mtp_pass_speedup": 2.452,
+      "mtp_decode_speedup": 3.013,
+      "bit_exact": "582/582",
+      "status": "PROMOTED"
+    },
+    "A1_8m_stage2_mtp3_v4096_s42": {
+      "id": "A1_8m_stage2_mtp3_v4096_s42",
+      "branch": "BranchA-Scaling",
+      "scale": "8M",
+      "description": "8M 4k Stage 2 + Joint MTP-3",
+      "params_m": 8.69,
+      "int4_mb": 4.4,
+      "clean_em_free": 69.07,
+      "clean_em_trie": 74.91,
+      "tool_acc": 91.07,
+      "multi_arg_em": 44.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 98.0,
+          "tool_acc": 96.0,
+          "arg_em": 32.0,
+          "arg_f1": 61.4,
+          "exact_match": 32.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 99.5,
+          "tool_acc": 87.0,
+          "arg_em": 81.5,
+          "arg_f1": 81.5,
+          "exact_match": 73.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 89.66,
+          "arg_em": 93.1,
+          "arg_f1": 93.1,
+          "exact_match": 89.66,
+          "false_trigger": 10.34,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.98,
+          "arg_em": 65.28,
+          "arg_f1": 67.75,
+          "exact_match": 62.96,
+          "false_trigger": 0.0,
+          "false_abstention": 0.46
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 44.0,
+          "arg_f1": 69.4,
+          "exact_match": 44.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 87.0,
+          "arg_em": 82.0,
+          "arg_f1": 82.0,
+          "exact_match": 73.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 89.66,
+          "arg_em": 93.1,
+          "arg_f1": 93.1,
+          "exact_match": 89.66,
+          "false_trigger": 10.34,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.98,
+          "arg_em": 78.7,
+          "arg_f1": 81.4,
+          "exact_match": 75.93,
+          "false_trigger": 0.0,
+          "false_abstention": 0.46
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 436,
+        "extra_arg": 46,
+        "missing_arg": 19,
+        "false_trigger": 12,
+        "wrong_tool": 38,
+        "wrong_arg_value": 18,
+        "wrong_arg_key": 11,
+        "false_abstention": 2
+      },
+      "m_un72_trie": 36.11,
+      "c_un12_trie": 16.67,
+      "synth_noise_em": 32.47,
+      "negation_12": 0.0,
+      "clinc_oos": 77.6,
+      "bpb_fp32": 0.738,
+      "bpb_int4": 0.788,
+      "mtp_pass_speedup": 2.439,
+      "mtp_decode_speedup": 3.001,
+      "bit_exact": "582/582",
+      "status": "CANDIDATE"
+    },
+    "A2_8m_stage2_cad_noise_kl": {
+      "id": "A2_8m_stage2_cad_noise_kl",
+      "branch": "BranchA-Joint",
+      "scale": "8M",
+      "description": "8M Stage 2 (Replay-Only KL) + CAD/Noise",
+      "params_m": 7.9,
+      "int4_mb": 4.0,
+      "clean_em_free": 69.24,
+      "clean_em_trie": 73.88,
+      "tool_acc": 88.14,
+      "multi_arg_em": 50.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 94.0,
+          "tool_acc": 92.0,
+          "arg_em": 42.0,
+          "arg_f1": 63.31,
+          "exact_match": 42.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 96.0,
+          "tool_acc": 83.5,
+          "arg_em": 86.0,
+          "arg_f1": 86.0,
+          "exact_match": 75.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 79.31,
+          "arg_em": 84.48,
+          "arg_f1": 84.48,
+          "exact_match": 79.31,
+          "false_trigger": 20.69,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 96.3,
+          "tool_acc": 88.89,
+          "arg_em": 68.52,
+          "arg_f1": 69.14,
+          "exact_match": 64.81,
+          "false_trigger": 0.0,
+          "false_abstention": 1.85
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 50.0,
+          "arg_f1": 69.51,
+          "exact_match": 50.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 86.0,
+          "arg_em": 89.5,
+          "arg_f1": 89.5,
+          "exact_match": 77.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 79.31,
+          "arg_em": 84.48,
+          "arg_f1": 84.48,
+          "exact_match": 79.31,
+          "false_trigger": 20.69,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.59,
+          "arg_em": 77.78,
+          "arg_f1": 79.01,
+          "exact_match": 73.61,
+          "false_trigger": 0.0,
+          "false_abstention": 1.85
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 430,
+        "extra_arg": 28,
+        "false_abstention": 10,
+        "missing_arg": 21,
+        "false_trigger": 24,
+        "wrong_arg_value": 23,
+        "wrong_tool": 35,
+        "wrong_arg_key": 11
+      },
+      "m_un72_trie": 33.33,
+      "c_un12_trie": 25.0,
+      "synth_noise_em": 46.39,
+      "negation_12": 41.67,
+      "clinc_oos": 66.4,
+      "bpb_fp32": 0.671,
+      "bpb_int4": 0.723,
+      "mtp_pass_speedup": null,
+      "mtp_decode_speedup": null,
+      "bit_exact": null,
+      "status": "PRUNED"
+    },
+    "A2_8m_stage2_joint_all_mtp3": {
+      "id": "A2_8m_stage2_joint_all_mtp3",
+      "branch": "BranchA-Joint",
+      "scale": "8M",
+      "description": "8M Stage 2 (Rep-KL) + CAD/Noise + CopyAug + MTP-3",
+      "params_m": 8.69,
+      "int4_mb": 4.4,
+      "clean_em_free": 71.48,
+      "clean_em_trie": 75.6,
+      "tool_acc": 89.86,
+      "multi_arg_em": 46.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 40.0,
+          "arg_f1": 62.68,
+          "exact_match": 40.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 99.0,
+          "tool_acc": 87.5,
+          "arg_em": 86.5,
+          "arg_f1": 86.5,
+          "exact_match": 77.5,
+          "false_trigger": 0.0,
+          "false_abstention": 3.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 99.14,
+          "tool_acc": 92.24,
+          "arg_em": 93.97,
+          "arg_f1": 93.97,
+          "exact_match": 92.24,
+          "false_trigger": 7.76,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 97.69,
+          "tool_acc": 87.04,
+          "arg_em": 64.81,
+          "arg_f1": 66.05,
+          "exact_match": 62.04,
+          "false_trigger": 0.0,
+          "false_abstention": 3.7
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 46.0,
+          "arg_f1": 67.68,
+          "exact_match": 46.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 88.5,
+          "arg_em": 87.5,
+          "arg_f1": 87.5,
+          "exact_match": 78.5,
+          "false_trigger": 0.0,
+          "false_abstention": 3.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.24,
+          "arg_em": 93.97,
+          "arg_f1": 93.97,
+          "exact_match": 92.24,
+          "false_trigger": 7.76,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 88.89,
+          "arg_em": 75.46,
+          "arg_f1": 77.62,
+          "exact_match": 70.83,
+          "false_trigger": 0.0,
+          "false_abstention": 3.7
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 440,
+        "extra_arg": 36,
+        "false_abstention": 15,
+        "missing_arg": 16,
+        "false_trigger": 9,
+        "wrong_tool": 35,
+        "wrong_arg_key": 11,
+        "wrong_arg_value": 20
+      },
+      "m_un72_trie": 37.5,
+      "c_un12_trie": 75.0,
+      "synth_noise_em": 40.21,
+      "negation_12": 83.33,
+      "clinc_oos": 82.4,
+      "bpb_fp32": 0.75,
+      "bpb_int4": 0.79,
+      "mtp_pass_speedup": 2.43,
+      "mtp_decode_speedup": 3.01,
+      "bit_exact": "582/582",
+      "status": "PROMOTED"
+    },
+    "A3_1m_stage2_mtp3_qad": {
+      "id": "A3_1m_stage2_mtp3_qad",
+      "branch": "BranchA-QAT",
+      "scale": "1M",
+      "description": "1M Stage 2 + MTP-3 + 5-ep STE QAD",
+      "params_m": 0.71,
+      "int4_mb": 0.361,
+      "clean_em_free": 69.59,
+      "clean_em_trie": 73.37,
+      "tool_acc": 87.46,
+      "multi_arg_em": 46.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 98.0,
+          "tool_acc": 92.0,
+          "arg_em": 40.0,
+          "arg_f1": 58.88,
+          "exact_match": 40.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 98.0,
+          "tool_acc": 83.0,
+          "arg_em": 89.5,
+          "arg_f1": 89.5,
+          "exact_match": 75.5,
+          "false_trigger": 0.0,
+          "false_abstention": 2.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 98.28,
+          "tool_acc": 82.76,
+          "arg_em": 88.79,
+          "arg_f1": 88.79,
+          "exact_match": 82.76,
+          "false_trigger": 17.24,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 99.07,
+          "tool_acc": 90.74,
+          "arg_em": 64.81,
+          "arg_f1": 66.05,
+          "exact_match": 63.89,
+          "false_trigger": 0.0,
+          "false_abstention": 0.93
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.0,
+          "arg_em": 46.0,
+          "arg_f1": 65.91,
+          "exact_match": 46.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 84.5,
+          "arg_em": 90.5,
+          "arg_f1": 90.5,
+          "exact_match": 76.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 82.76,
+          "arg_em": 89.66,
+          "arg_f1": 89.66,
+          "exact_match": 82.76,
+          "false_trigger": 17.24,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 91.67,
+          "arg_em": 75.0,
+          "arg_f1": 77.47,
+          "exact_match": 72.22,
+          "false_trigger": 0.0,
+          "false_abstention": 0.93
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 427,
+        "extra_arg": 28,
+        "false_abstention": 7,
+        "missing_arg": 19,
+        "false_trigger": 20,
+        "wrong_tool": 46,
+        "wrong_arg_value": 22,
+        "wrong_arg_key": 13
+      },
+      "m_un72_trie": 25.0,
+      "c_un12_trie": 16.67,
+      "synth_noise_em": 34.88,
+      "negation_12": 0.0,
+      "clinc_oos": 80.8,
+      "bpb_fp32": 1.3,
+      "bpb_int4": 1.264,
+      "mtp_pass_speedup": 2.431,
+      "mtp_decode_speedup": 3.006,
+      "bit_exact": "582/582",
+      "status": "PROMOTED"
+    },
+    "A3_8m_stage2_mtp3_qad": {
+      "id": "A3_8m_stage2_mtp3_qad",
+      "branch": "BranchA-QAT",
+      "scale": "8M",
+      "description": "8M Stage 2 + MTP-3 + 5-ep STE QAD",
+      "params_m": 8.69,
+      "int4_mb": 4.4,
+      "clean_em_free": 77.49,
+      "clean_em_trie": 81.1,
+      "tool_acc": 92.61,
+      "multi_arg_em": 46.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 36.0,
+          "arg_f1": 65.18,
+          "exact_match": 36.0,
+          "false_trigger": 0.0,
+          "false_abstention": 4.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 99.5,
+          "tool_acc": 89.0,
+          "arg_em": 90.5,
+          "arg_f1": 90.5,
+          "exact_match": 83.5,
+          "false_trigger": 0.0,
+          "false_abstention": 0.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.97,
+          "arg_em": 95.69,
+          "arg_f1": 95.69,
+          "exact_match": 93.97,
+          "false_trigger": 6.03,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.91,
+          "arg_em": 74.54,
+          "arg_f1": 76.08,
+          "exact_match": 72.69,
+          "false_trigger": 0.0,
+          "false_abstention": 0.46
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 46.0,
+          "arg_f1": 70.05,
+          "exact_match": 46.0,
+          "false_trigger": 0.0,
+          "false_abstention": 4.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 89.0,
+          "arg_em": 91.0,
+          "arg_f1": 91.0,
+          "exact_match": 83.5,
+          "false_trigger": 0.0,
+          "false_abstention": 0.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.97,
+          "arg_em": 95.69,
+          "arg_f1": 95.69,
+          "exact_match": 93.97,
+          "false_trigger": 6.03,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.91,
+          "arg_em": 81.94,
+          "arg_f1": 83.49,
+          "exact_match": 80.09,
+          "false_trigger": 0.0,
+          "false_abstention": 0.46
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 472,
+        "extra_arg": 18,
+        "missing_arg": 19,
+        "false_abstention": 4,
+        "false_trigger": 7,
+        "wrong_tool": 32,
+        "wrong_arg_value": 19,
+        "wrong_arg_key": 11
+      },
+      "m_un72_trie": 37.5,
+      "c_un12_trie": 25.0,
+      "synth_noise_em": 38.66,
+      "negation_12": 0.0,
+      "clinc_oos": 82.4,
+      "bpb_fp32": 0.719,
+      "bpb_int4": 0.717,
+      "mtp_pass_speedup": 2.449,
+      "mtp_decode_speedup": 3.048,
+      "bit_exact": "582/582",
+      "status": "PROMOTED"
+    },
+    "A3_8m_joint_mtp3_qad": {
+      "id": "A3_8m_joint_mtp3_qad",
+      "branch": "BranchA-QAT",
+      "scale": "8M",
+      "description": "8M Joint All + MTP-3 + 5-ep STE QAD",
+      "params_m": 8.69,
+      "int4_mb": 4.4,
+      "clean_em_free": 73.2,
+      "clean_em_trie": 75.77,
+      "tool_acc": 90.89,
+      "multi_arg_em": 46.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 40.0,
+          "arg_f1": 66.84,
+          "exact_match": 40.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 99.5,
+          "tool_acc": 88.5,
+          "arg_em": 85.0,
+          "arg_f1": 85.0,
+          "exact_match": 76.5,
+          "false_trigger": 0.0,
+          "false_abstention": 4.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.97,
+          "arg_em": 93.97,
+          "arg_f1": 93.97,
+          "exact_match": 93.97,
+          "false_trigger": 6.03,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 99.54,
+          "tool_acc": 88.89,
+          "arg_em": 69.44,
+          "arg_f1": 71.6,
+          "exact_match": 66.67,
+          "false_trigger": 0.0,
+          "false_abstention": 4.17
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 46.0,
+          "arg_f1": 71.6,
+          "exact_match": 46.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 89.0,
+          "arg_em": 85.0,
+          "arg_f1": 85.0,
+          "exact_match": 76.5,
+          "false_trigger": 0.0,
+          "false_abstention": 4.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.97,
+          "arg_em": 93.97,
+          "arg_f1": 93.97,
+          "exact_match": 93.97,
+          "false_trigger": 6.03,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 89.35,
+          "arg_em": 75.93,
+          "arg_f1": 78.7,
+          "exact_match": 72.22,
+          "false_trigger": 0.0,
+          "false_abstention": 4.17
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 441,
+        "extra_arg": 44,
+        "false_abstention": 18,
+        "missing_arg": 18,
+        "false_trigger": 7,
+        "wrong_tool": 28,
+        "wrong_arg_key": 9,
+        "wrong_arg_value": 17
+      },
+      "m_un72_trie": 36.11,
+      "c_un12_trie": 66.67,
+      "synth_noise_em": 41.92,
+      "negation_12": 83.33,
+      "clinc_oos": 85.4,
+      "bpb_fp32": 0.74,
+      "bpb_int4": 0.727,
+      "mtp_pass_speedup": 2.457,
+      "mtp_decode_speedup": 3.068,
+      "bit_exact": "582/582",
+      "status": "PROMOTED"
+    },
+    "A4_8m_lora_r8": {
+      "id": "A4_8m_lora_r8",
+      "branch": "BranchA-Sensitivity",
+      "scale": "8M",
+      "description": "8M Stage 2 + Merged LoRA r=8",
+      "params_m": 7.9,
+      "int4_mb": 4.0,
+      "clean_em_free": 54.3,
+      "clean_em_trie": 62.2,
+      "tool_acc": 81.44,
+      "multi_arg_em": 28.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 88.0,
+          "tool_acc": 88.0,
+          "arg_em": 18.0,
+          "arg_f1": 34.67,
+          "exact_match": 18.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 94.0,
+          "tool_acc": 74.0,
+          "arg_em": 84.0,
+          "arg_f1": 84.0,
+          "exact_match": 67.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 93.97,
+          "tool_acc": 75.0,
+          "arg_em": 81.03,
+          "arg_f1": 81.03,
+          "exact_match": 75.0,
+          "false_trigger": 25.0,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 93.52,
+          "tool_acc": 81.48,
+          "arg_em": 41.67,
+          "arg_f1": 43.44,
+          "exact_match": 39.81,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 28.0,
+          "arg_f1": 53.4,
+          "exact_match": 28.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 77.5,
+          "arg_em": 87.5,
+          "arg_f1": 87.5,
+          "exact_match": 68.5,
+          "false_trigger": 0.0,
+          "false_abstention": 2.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 75.86,
+          "arg_em": 83.62,
+          "arg_f1": 83.62,
+          "exact_match": 75.86,
+          "false_trigger": 24.14,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 85.19,
+          "arg_em": 60.19,
+          "arg_f1": 63.5,
+          "exact_match": 56.94,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 362,
+        "missing_arg": 34,
+        "false_abstention": 5,
+        "extra_arg": 34,
+        "wrong_tool": 75,
+        "false_trigger": 28,
+        "wrong_arg_value": 25,
+        "wrong_arg_key": 19
+      },
+      "m_un72_trie": 22.22,
+      "c_un12_trie": 16.67,
+      "synth_noise_em": 31.27,
+      "negation_12": 0.0,
+      "clinc_oos": 69.8,
+      "bpb_fp32": 0.583,
+      "bpb_int4": 0.676,
+      "mtp_pass_speedup": null,
+      "mtp_decode_speedup": null,
+      "bit_exact": null,
+      "status": "PRUNED"
+    },
+    "A4_8m_lora_r32": {
+      "id": "A4_8m_lora_r32",
+      "branch": "BranchA-Sensitivity",
+      "scale": "8M",
+      "description": "8M Stage 2 + Merged LoRA r=32",
+      "params_m": 7.9,
+      "int4_mb": 4.0,
+      "clean_em_free": 70.27,
+      "clean_em_trie": 74.23,
+      "tool_acc": 88.83,
+      "multi_arg_em": 40.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 36.0,
+          "arg_f1": 55.94,
+          "exact_match": 36.0,
+          "false_trigger": 0.0,
+          "false_abstention": 4.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 99.0,
+          "tool_acc": 82.0,
+          "arg_em": 88.0,
+          "arg_f1": 88.0,
+          "exact_match": 76.0,
+          "false_trigger": 0.0,
+          "false_abstention": 3.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 98.28,
+          "tool_acc": 93.1,
+          "arg_em": 95.69,
+          "arg_f1": 95.69,
+          "exact_match": 93.1,
+          "false_trigger": 6.9,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 96.3,
+          "tool_acc": 88.89,
+          "arg_em": 62.96,
+          "arg_f1": 64.51,
+          "exact_match": 60.65,
+          "false_trigger": 0.0,
+          "false_abstention": 0.93
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 40.0,
+          "arg_f1": 59.84,
+          "exact_match": 40.0,
+          "false_trigger": 0.0,
+          "false_abstention": 4.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 82.5,
+          "arg_em": 88.5,
+          "arg_f1": 88.5,
+          "exact_match": 76.0,
+          "false_trigger": 0.0,
+          "false_abstention": 3.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.1,
+          "arg_em": 95.69,
+          "arg_f1": 95.69,
+          "exact_match": 93.1,
+          "false_trigger": 6.9,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 91.2,
+          "arg_em": 74.07,
+          "arg_f1": 76.23,
+          "exact_match": 70.37,
+          "false_trigger": 0.0,
+          "false_abstention": 0.93
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 432,
+        "false_abstention": 10,
+        "wrong_arg_value": 27,
+        "missing_arg": 20,
+        "extra_arg": 25,
+        "false_trigger": 8,
+        "wrong_arg_key": 13,
+        "wrong_tool": 47
+      },
+      "m_un72_trie": 36.11,
+      "c_un12_trie": 41.67,
+      "synth_noise_em": 34.19,
+      "negation_12": 0.0,
+      "clinc_oos": 90.4,
+      "bpb_fp32": 0.587,
+      "bpb_int4": 0.676,
+      "mtp_pass_speedup": null,
+      "mtp_decode_speedup": null,
+      "bit_exact": null,
+      "status": "CONTROL"
+    },
+    "A4_8m_lora_r64": {
+      "id": "A4_8m_lora_r64",
+      "branch": "BranchA-Sensitivity",
+      "scale": "8M",
+      "description": "8M Stage 2 + Merged LoRA r=64",
+      "params_m": 7.9,
+      "int4_mb": 4.0,
+      "clean_em_free": 75.26,
+      "clean_em_trie": 78.87,
+      "tool_acc": 90.38,
+      "multi_arg_em": 46.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 96.0,
+          "arg_em": 40.0,
+          "arg_f1": 62.2,
+          "exact_match": 40.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 99.0,
+          "tool_acc": 83.0,
+          "arg_em": 93.0,
+          "arg_f1": 93.0,
+          "exact_match": 79.0,
+          "false_trigger": 0.0,
+          "false_abstention": 4.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 95.69,
+          "arg_em": 97.41,
+          "arg_f1": 97.41,
+          "exact_match": 95.69,
+          "false_trigger": 4.31,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 99.54,
+          "tool_acc": 91.67,
+          "arg_em": 71.76,
+          "arg_f1": 72.38,
+          "exact_match": 68.98,
+          "false_trigger": 0.0,
+          "false_abstention": 4.17
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 96.0,
+          "arg_em": 46.0,
+          "arg_f1": 67.8,
+          "exact_match": 46.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 84.0,
+          "arg_em": 93.0,
+          "arg_f1": 93.0,
+          "exact_match": 79.0,
+          "false_trigger": 0.0,
+          "false_abstention": 4.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 95.69,
+          "arg_em": 97.41,
+          "arg_f1": 97.41,
+          "exact_match": 95.69,
+          "false_trigger": 4.31,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.13,
+          "arg_em": 80.56,
+          "arg_f1": 81.79,
+          "exact_match": 77.31,
+          "false_trigger": 0.0,
+          "false_abstention": 4.17
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 459,
+        "extra_arg": 17,
+        "false_abstention": 19,
+        "wrong_arg_value": 21,
+        "missing_arg": 21,
+        "wrong_tool": 32,
+        "wrong_arg_key": 8,
+        "false_trigger": 5
+      },
+      "m_un72_trie": 40.28,
+      "c_un12_trie": 33.33,
+      "synth_noise_em": 35.74,
+      "negation_12": 0.0,
+      "clinc_oos": 92.8,
+      "bpb_fp32": 0.603,
+      "bpb_int4": 0.686,
+      "mtp_pass_speedup": null,
+      "mtp_decode_speedup": null,
+      "bit_exact": null,
+      "status": "PROMOTED"
+    },
+    "A4_8m_ab_low": {
+      "id": "A4_8m_ab_low",
+      "branch": "BranchA-Sensitivity",
+      "scale": "8M",
+      "description": "8M Stage 2 sensitivity (alpha=0.10, beta=0.05)",
+      "params_m": 7.9,
+      "int4_mb": 4.0,
+      "clean_em_free": 78.87,
+      "clean_em_trie": 81.44,
+      "tool_acc": 93.3,
+      "multi_arg_em": 52.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 54.0,
+          "arg_f1": 75.2,
+          "exact_match": 52.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 99.5,
+          "tool_acc": 89.5,
+          "arg_em": 91.0,
+          "arg_f1": 91.0,
+          "exact_match": 82.5,
+          "false_trigger": 0.0,
+          "false_abstention": 1.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.97,
+          "arg_em": 96.55,
+          "arg_f1": 96.55,
+          "exact_match": 93.97,
+          "false_trigger": 6.03,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 99.54,
+          "tool_acc": 94.44,
+          "arg_em": 75.46,
+          "arg_f1": 76.08,
+          "exact_match": 73.61,
+          "false_trigger": 0.0,
+          "false_abstention": 0.46
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 54.0,
+          "arg_f1": 75.0,
+          "exact_match": 52.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 90.0,
+          "arg_em": 91.0,
+          "arg_f1": 91.0,
+          "exact_match": 82.5,
+          "false_trigger": 0.0,
+          "false_abstention": 1.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.97,
+          "arg_em": 96.55,
+          "arg_f1": 96.55,
+          "exact_match": 93.97,
+          "false_trigger": 6.03,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.91,
+          "arg_em": 82.41,
+          "arg_f1": 83.33,
+          "exact_match": 80.56,
+          "false_trigger": 0.0,
+          "false_abstention": 0.46
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 474,
+        "extra_arg": 23,
+        "wrong_tool": 28,
+        "missing_arg": 17,
+        "wrong_arg_value": 20,
+        "wrong_arg_key": 9,
+        "false_trigger": 7,
+        "false_abstention": 4
+      },
+      "m_un72_trie": 38.89,
+      "c_un12_trie": 41.67,
+      "synth_noise_em": 36.94,
+      "negation_12": 0.0,
+      "clinc_oos": 84.6,
+      "bpb_fp32": 0.691,
+      "bpb_int4": 0.754,
+      "mtp_pass_speedup": null,
+      "mtp_decode_speedup": null,
+      "bit_exact": null,
+      "status": "PROMOTED"
+    },
+    "A4_8m_ab_high": {
+      "id": "A4_8m_ab_high",
+      "branch": "BranchA-Sensitivity",
+      "scale": "8M",
+      "description": "8M Stage 2 sensitivity (alpha=0.50, beta=0.40)",
+      "params_m": 7.9,
+      "int4_mb": 4.0,
+      "clean_em_free": 77.32,
+      "clean_em_trie": 79.55,
+      "tool_acc": 91.92,
+      "multi_arg_em": 56.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 54.0,
+          "arg_f1": 72.54,
+          "exact_match": 54.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 98.0,
+          "tool_acc": 89.5,
+          "arg_em": 89.0,
+          "arg_f1": 89.0,
+          "exact_match": 82.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 99.14,
+          "tool_acc": 91.38,
+          "arg_em": 93.97,
+          "arg_f1": 93.97,
+          "exact_match": 91.38,
+          "false_trigger": 8.62,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 99.07,
+          "tool_acc": 93.06,
+          "arg_em": 74.54,
+          "arg_f1": 76.08,
+          "exact_match": 70.83,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 56.0,
+          "arg_f1": 73.34,
+          "exact_match": 56.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 90.5,
+          "arg_em": 91.0,
+          "arg_f1": 91.0,
+          "exact_match": 83.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 91.38,
+          "arg_em": 93.97,
+          "arg_f1": 93.97,
+          "exact_match": 91.38,
+          "false_trigger": 8.62,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.06,
+          "arg_em": 80.09,
+          "arg_f1": 81.64,
+          "exact_match": 75.46,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 463,
+        "extra_arg": 21,
+        "missing_arg": 18,
+        "false_abstention": 2,
+        "false_trigger": 10,
+        "wrong_arg_key": 9,
+        "wrong_tool": 35,
+        "wrong_arg_value": 24
+      },
+      "m_un72_trie": 34.72,
+      "c_un12_trie": 33.33,
+      "synth_noise_em": 37.97,
+      "negation_12": 0.0,
+      "clinc_oos": 75.6,
+      "bpb_fp32": 0.616,
+      "bpb_int4": 0.672,
+      "mtp_pass_speedup": null,
+      "mtp_decode_speedup": null,
+      "bit_exact": null,
+      "status": "CONTROL"
+    },
+    "A4_smollm2_135m_int4_fixed": {
+      "id": "A4_smollm2_135m_int4_fixed",
+      "branch": "External",
+      "scale": "Ext",
+      "description": "SmolLM2-135M tuned JSON SFT (asym_keep_emb INT4)",
+      "params_m": 134.5,
+      "int4_mb": 68.151,
+      "clean_em_free": 18.56,
+      "tool_acc": 32.99,
+      "synth_noise_em": 11.68,
+      "clinc_oos": 24.8,
+      "status": "CONTROL",
+      "notes": "FP32=79.9%; modes={\"sym_all\": {\"clean_em\": 0.0, \"syntax\": 0.0, \"tool_acc\": 0.0, \"asr_em\": 0.0, \"clinc_oos\": 0.0}, \"sym_keep_emb\": {\"clean_em\": 0.0, \"syntax\": 0.0, \"tool_acc\": 0.0, \"asr_em\": 0.0, \"clinc_oos\": 0.0}, \"asym_all\": {\"clean_em\": 6.53, \"syntax\": 26.29, \"tool_acc\": 10.31, \"asr_em\": 3.95, \"clinc_oos\": 2.4}, \"asym_keep_emb\": {\"clean_em\": 18.56, \"syntax\": 63.23, \"tool_acc\": 32.99, \"asr_em\": 11.68, \"clinc_oos\": 24.8}}"
+    }
+  },
+  "updated": "2026-12-15 23:10:40"
+}

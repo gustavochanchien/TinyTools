@@ -1,0 +1,2139 @@
+{
+  "updated": "2026-12-19 17:49:15",
+  "owner": "release-val",
+  "soft_mtp_ab": {
+    "baseline_id": "H5_8m_clean_cad_mtp3_relaxqat",
+    "candidate_id": "SoftMTP_8m_s42",
+    "winner": "H5_8m_clean_cad_mtp3_relaxqat",
+    "winning_recipe": "h5_standard_mtp3_relaxqat",
+    "use_soft_mtp_for_8m": false,
+    "baseline_score": 352.531,
+    "candidate_score": 333.992,
+    "candidate_guards_ok": false,
+    "comparison": {
+      "clean_em_free": {
+        "baseline_h5": 77.84,
+        "candidate_softmtp": 76.63,
+        "delta": -1.21
+      },
+      "clean_em_trie": {
+        "baseline_h5": 80.41,
+        "candidate_softmtp": 79.21,
+        "delta": -1.2
+      },
+      "tool_acc": {
+        "baseline_h5": 92.1,
+        "candidate_softmtp": 91.24,
+        "delta": -0.86
+      },
+      "multi_arg_em": {
+        "baseline_h5": 62.0,
+        "candidate_softmtp": 50.0,
+        "delta": -12.0
+      },
+      "m_un72_trie": {
+        "baseline_h5": 43.06,
+        "candidate_softmtp": 41.67,
+        "delta": -1.39
+      },
+      "synth_noise_em": {
+        "baseline_h5": 32.3,
+        "candidate_softmtp": 32.3,
+        "delta": 0.0
+      },
+      "real_asr_clean_em": {
+        "baseline_h5": 70.27,
+        "candidate_softmtp": 69.59,
+        "delta": -0.68
+      },
+      "real_asr_noisy_em": {
+        "baseline_h5": 67.87,
+        "candidate_softmtp": 67.53,
+        "delta": -0.34
+      },
+      "negation_12": {
+        "baseline_h5": 75.0,
+        "candidate_softmtp": 66.67,
+        "delta": -8.33
+      },
+      "clinc_oos": {
+        "baseline_h5": 84.4,
+        "candidate_softmtp": 77.6,
+        "delta": -6.8
+      },
+      "bpb_int4": {
+        "baseline_h5": 0.703,
+        "candidate_softmtp": 0.734,
+        "delta": 0.031
+      },
+      "mtp_decode_speedup": {
+        "baseline_h5": 3.085,
+        "candidate_softmtp": 3.059,
+        "delta": -0.026
+      }
+    },
+    "rationale": "Composite flagship score: SoftMTP=333.99 vs H5=352.53 (guards_ok=False; Clean+Trie 79.21% vs 80.41%, MultiArg 50.0% vs 62.0%, M-Un72 41.67% vs 43.06%, RealASR 69.59% vs 70.27%, Neg 66.7% vs 75.0%, OOS 77.6% vs 84.4%, BPB4 0.734 vs 0.703, MTP 3.059x vs 3.085x). Winner: H5_8m_clean_cad_mtp3_relaxqat."
+  },
+  "summary": {
+    "TinyTools-8M": {
+      "tier": "TinyTools-8M",
+      "scale": "8M",
+      "params_m": 8.69,
+      "int4_mb": 4.4,
+      "vocab_size": 4096,
+      "recipe": "Clean-First Stage-2 (a=0.10, b=0.05, 2x Multi-Arg, MTP-3) -> 5-ep Masked-KL RelaxQAT (CAD+CopyAug)",
+      "std_ddof": 1,
+      "n_seeds": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "run_ids": [
+        "TinyTools8M_relaxqat_s42",
+        "TinyTools8M_relaxqat_s43",
+        "TinyTools8M_relaxqat_s44"
+      ],
+      "checkpoint_dirs": {
+        "s42": "runs/hero_tool/H5_8m_clean_cad_mtp3_relaxqat",
+        "s43": "runs/release_multiseed/TinyTools8M_relaxqat_s43",
+        "s44": "runs/release_multiseed/TinyTools8M_relaxqat_s44"
+      },
+      "bit_exact_by_seed": {
+        "s42": "582/582",
+        "s43": "582/582",
+        "s44": "582/582"
+      },
+      "all_bit_exact": true,
+      "best_seed": 42,
+      "best_seed_run_id": "TinyTools8M_relaxqat_s42",
+      "best_checkpoint_dir": "runs/hero_tool/H5_8m_clean_cad_mtp3_relaxqat",
+      "metrics": {
+        "clean_em_free": {
+          "mean": 76.863,
+          "std": 1.147,
+          "min": 75.6,
+          "max": 77.84,
+          "values": [
+            77.84,
+            75.6,
+            77.15
+          ]
+        },
+        "clean_em_trie": {
+          "mean": 78.92,
+          "std": 1.389,
+          "min": 77.66,
+          "max": 80.41,
+          "values": [
+            80.41,
+            77.66,
+            78.69
+          ]
+        },
+        "tool_acc": {
+          "mean": 91.123,
+          "std": 0.85,
+          "min": 90.55,
+          "max": 92.1,
+          "values": [
+            92.1,
+            90.72,
+            90.55
+          ]
+        },
+        "multi_arg_em": {
+          "mean": 58.0,
+          "std": 3.464,
+          "min": 56.0,
+          "max": 62.0,
+          "values": [
+            62.0,
+            56.0,
+            56.0
+          ]
+        },
+        "m_un72_trie": {
+          "mean": 37.5,
+          "std": 5.012,
+          "min": 33.33,
+          "max": 43.06,
+          "values": [
+            43.06,
+            36.11,
+            33.33
+          ]
+        },
+        "c_un12_trie": {
+          "mean": 58.333,
+          "std": 8.335,
+          "min": 50.0,
+          "max": 66.67,
+          "values": [
+            58.33,
+            66.67,
+            50.0
+          ]
+        },
+        "synth_noise_em": {
+          "mean": 31.327,
+          "std": 0.946,
+          "min": 30.41,
+          "max": 32.3,
+          "values": [
+            32.3,
+            30.41,
+            31.27
+          ]
+        },
+        "real_asr_clean_em": {
+          "mean": 69.297,
+          "std": 1.686,
+          "min": 67.35,
+          "max": 70.27,
+          "values": [
+            70.27,
+            67.35,
+            70.27
+          ]
+        },
+        "real_asr_clean_tool": {
+          "mean": 90.607,
+          "std": 0.653,
+          "min": 89.86,
+          "max": 91.07,
+          "values": [
+            90.89,
+            89.86,
+            91.07
+          ]
+        },
+        "real_asr_noisy_em": {
+          "mean": 66.953,
+          "std": 1.443,
+          "min": 65.29,
+          "max": 67.87,
+          "values": [
+            67.87,
+            65.29,
+            67.7
+          ]
+        },
+        "real_asr_noisy_tool": {
+          "mean": 88.2,
+          "std": 0.772,
+          "min": 87.46,
+          "max": 89.0,
+          "values": [
+            89.0,
+            87.46,
+            88.14
+          ]
+        },
+        "negation_12": {
+          "mean": 77.777,
+          "std": 4.809,
+          "min": 75.0,
+          "max": 83.33,
+          "values": [
+            75.0,
+            75.0,
+            83.33
+          ]
+        },
+        "clinc_oos": {
+          "mean": 81.867,
+          "std": 3.557,
+          "min": 77.8,
+          "max": 84.4,
+          "values": [
+            84.4,
+            77.8,
+            83.4
+          ]
+        },
+        "bpb_fp32": {
+          "mean": 0.706,
+          "std": 0.002,
+          "min": 0.703,
+          "max": 0.707,
+          "values": [
+            0.707,
+            0.703,
+            0.707
+          ]
+        },
+        "bpb_int4": {
+          "mean": 0.731,
+          "std": 0.025,
+          "min": 0.703,
+          "max": 0.749,
+          "values": [
+            0.703,
+            0.742,
+            0.749
+          ]
+        },
+        "mtp_pass_speedup": {
+          "mean": 2.468,
+          "std": 0.008,
+          "min": 2.46,
+          "max": 2.475,
+          "values": [
+            2.475,
+            2.46,
+            2.469
+          ]
+        },
+        "mtp_decode_speedup": {
+          "mean": 3.071,
+          "std": 0.013,
+          "min": 3.06,
+          "max": 3.085,
+          "values": [
+            3.085,
+            3.06,
+            3.069
+          ]
+        }
+      }
+    },
+    "TinyTools-3M": {
+      "tier": "TinyTools-3M",
+      "scale": "3M",
+      "params_m": 2.31,
+      "int4_mb": 1.171,
+      "vocab_size": 2048,
+      "recipe": "Clean-First Stage-2 (a=0.15, b=0.10, 2x Multi-Arg, MTP-3) -> 5-ep Masked-KL RelaxQAT (light CAD+CopyAug)",
+      "std_ddof": 1,
+      "n_seeds": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "run_ids": [
+        "TinyTools3M_relaxqat_s42",
+        "TinyTools3M_relaxqat_s43",
+        "TinyTools3M_relaxqat_s44"
+      ],
+      "checkpoint_dirs": {
+        "s42": "runs/release_multiseed/TinyTools3M_relaxqat_s42",
+        "s43": "runs/release_multiseed/TinyTools3M_relaxqat_s43",
+        "s44": "runs/release_multiseed/TinyTools3M_relaxqat_s44"
+      },
+      "bit_exact_by_seed": {
+        "s42": "582/582",
+        "s43": "582/582",
+        "s44": "582/582"
+      },
+      "all_bit_exact": true,
+      "best_seed": 43,
+      "best_seed_run_id": "TinyTools3M_relaxqat_s43",
+      "best_checkpoint_dir": "runs/release_multiseed/TinyTools3M_relaxqat_s43",
+      "metrics": {
+        "clean_em_free": {
+          "mean": 72.223,
+          "std": 1.268,
+          "min": 70.79,
+          "max": 73.2,
+          "values": [
+            72.68,
+            73.2,
+            70.79
+          ]
+        },
+        "clean_em_trie": {
+          "mean": 76.06,
+          "std": 1.221,
+          "min": 74.74,
+          "max": 77.15,
+          "values": [
+            76.29,
+            77.15,
+            74.74
+          ]
+        },
+        "tool_acc": {
+          "mean": 89.06,
+          "std": 1.035,
+          "min": 87.97,
+          "max": 90.03,
+          "values": [
+            90.03,
+            89.18,
+            87.97
+          ]
+        },
+        "multi_arg_em": {
+          "mean": 52.667,
+          "std": 1.155,
+          "min": 52.0,
+          "max": 54.0,
+          "values": [
+            52.0,
+            52.0,
+            54.0
+          ]
+        },
+        "m_un72_trie": {
+          "mean": 38.427,
+          "std": 5.618,
+          "min": 31.94,
+          "max": 41.67,
+          "values": [
+            31.94,
+            41.67,
+            41.67
+          ]
+        },
+        "c_un12_trie": {
+          "mean": 36.11,
+          "std": 12.73,
+          "min": 25.0,
+          "max": 50.0,
+          "values": [
+            25.0,
+            50.0,
+            33.33
+          ]
+        },
+        "synth_noise_em": {
+          "mean": 33.05,
+          "std": 2.244,
+          "min": 30.93,
+          "max": 35.4,
+          "values": [
+            30.93,
+            35.4,
+            32.82
+          ]
+        },
+        "real_asr_clean_em": {
+          "mean": 67.293,
+          "std": 0.946,
+          "min": 66.32,
+          "max": 68.21,
+          "values": [
+            68.21,
+            67.35,
+            66.32
+          ]
+        },
+        "real_asr_clean_tool": {
+          "mean": 87.227,
+          "std": 0.809,
+          "min": 86.6,
+          "max": 88.14,
+          "values": [
+            88.14,
+            86.94,
+            86.6
+          ]
+        },
+        "real_asr_noisy_em": {
+          "mean": 64.433,
+          "std": 1.046,
+          "min": 63.23,
+          "max": 65.12,
+          "values": [
+            65.12,
+            64.95,
+            63.23
+          ]
+        },
+        "real_asr_noisy_tool": {
+          "mean": 84.71,
+          "std": 0.69,
+          "min": 84.02,
+          "max": 85.4,
+          "values": [
+            85.4,
+            84.71,
+            84.02
+          ]
+        },
+        "negation_12": {
+          "mean": 44.443,
+          "std": 9.624,
+          "min": 33.33,
+          "max": 50.0,
+          "values": [
+            33.33,
+            50.0,
+            50.0
+          ]
+        },
+        "clinc_oos": {
+          "mean": 78.8,
+          "std": 1.637,
+          "min": 77.0,
+          "max": 80.2,
+          "values": [
+            77.0,
+            80.2,
+            79.2
+          ]
+        },
+        "bpb_fp32": {
+          "mean": 1.07,
+          "std": 0.014,
+          "min": 1.061,
+          "max": 1.086,
+          "values": [
+            1.086,
+            1.061,
+            1.063
+          ]
+        },
+        "bpb_int4": {
+          "mean": 1.084,
+          "std": 0.06,
+          "min": 1.046,
+          "max": 1.153,
+          "values": [
+            1.153,
+            1.046,
+            1.054
+          ]
+        },
+        "mtp_pass_speedup": {
+          "mean": 2.467,
+          "std": 0.02,
+          "min": 2.444,
+          "max": 2.478,
+          "values": [
+            2.444,
+            2.478,
+            2.478
+          ]
+        },
+        "mtp_decode_speedup": {
+          "mean": 3.051,
+          "std": 0.03,
+          "min": 3.017,
+          "max": 3.075,
+          "values": [
+            3.017,
+            3.075,
+            3.062
+          ]
+        }
+      }
+    },
+    "TinyTools-1M": {
+      "tier": "TinyTools-1M",
+      "scale": "1M",
+      "params_m": 0.71,
+      "int4_mb": 0.361,
+      "vocab_size": 2048,
+      "recipe": "Stage-2 (a=0.25, b=0.20, MTP-3) -> 5-ep RelaxQAT",
+      "std_ddof": 1,
+      "n_seeds": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "run_ids": [
+        "TinyTools1M_relaxqat_s42",
+        "TinyTools1M_relaxqat_s43",
+        "TinyTools1M_relaxqat_s44"
+      ],
+      "checkpoint_dirs": {
+        "s42": "runs/release_multiseed/TinyTools1M_relaxqat_s42",
+        "s43": "runs/release_multiseed/TinyTools1M_relaxqat_s43",
+        "s44": "runs/release_multiseed/TinyTools1M_relaxqat_s44"
+      },
+      "bit_exact_by_seed": {
+        "s42": "582/582",
+        "s43": "582/582",
+        "s44": "582/582"
+      },
+      "all_bit_exact": true,
+      "best_seed": 42,
+      "best_seed_run_id": "TinyTools1M_relaxqat_s42",
+      "best_checkpoint_dir": "runs/release_multiseed/TinyTools1M_relaxqat_s42",
+      "metrics": {
+        "clean_em_free": {
+          "mean": 69.417,
+          "std": 3.342,
+          "min": 65.64,
+          "max": 71.99,
+          "values": [
+            71.99,
+            65.64,
+            70.62
+          ]
+        },
+        "clean_em_trie": {
+          "mean": 73.997,
+          "std": 2.699,
+          "min": 70.96,
+          "max": 76.12,
+          "values": [
+            76.12,
+            70.96,
+            74.91
+          ]
+        },
+        "tool_acc": {
+          "mean": 88.143,
+          "std": 1.375,
+          "min": 86.77,
+          "max": 89.52,
+          "values": [
+            89.52,
+            86.77,
+            88.14
+          ]
+        },
+        "multi_arg_em": {
+          "mean": 47.333,
+          "std": 3.055,
+          "min": 44.0,
+          "max": 50.0,
+          "values": [
+            44.0,
+            50.0,
+            48.0
+          ]
+        },
+        "m_un72_trie": {
+          "mean": 29.633,
+          "std": 0.803,
+          "min": 29.17,
+          "max": 30.56,
+          "values": [
+            29.17,
+            29.17,
+            30.56
+          ]
+        },
+        "c_un12_trie": {
+          "mean": 13.89,
+          "std": 4.815,
+          "min": 8.33,
+          "max": 16.67,
+          "values": [
+            16.67,
+            8.33,
+            16.67
+          ]
+        },
+        "synth_noise_em": {
+          "mean": 33.62,
+          "std": 2.554,
+          "min": 31.44,
+          "max": 36.43,
+          "values": [
+            36.43,
+            31.44,
+            32.99
+          ]
+        },
+        "real_asr_clean_em": {
+          "mean": 66.093,
+          "std": 3.245,
+          "min": 62.54,
+          "max": 68.9,
+          "values": [
+            68.9,
+            62.54,
+            66.84
+          ]
+        },
+        "real_asr_clean_tool": {
+          "mean": 87.0,
+          "std": 1.389,
+          "min": 85.74,
+          "max": 88.49,
+          "values": [
+            88.49,
+            85.74,
+            86.77
+          ]
+        },
+        "real_asr_noisy_em": {
+          "mean": 62.773,
+          "std": 3.19,
+          "min": 59.45,
+          "max": 65.81,
+          "values": [
+            65.81,
+            59.45,
+            63.06
+          ]
+        },
+        "real_asr_noisy_tool": {
+          "mean": 83.503,
+          "std": 1.939,
+          "min": 82.3,
+          "max": 85.74,
+          "values": [
+            85.74,
+            82.3,
+            82.47
+          ]
+        },
+        "negation_12": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "clinc_oos": {
+          "mean": 80.133,
+          "std": 3.646,
+          "min": 76.2,
+          "max": 83.4,
+          "values": [
+            80.8,
+            76.2,
+            83.4
+          ]
+        },
+        "bpb_fp32": {
+          "mean": 1.278,
+          "std": 0.005,
+          "min": 1.274,
+          "max": 1.283,
+          "values": [
+            1.274,
+            1.277,
+            1.283
+          ]
+        },
+        "bpb_int4": {
+          "mean": 1.264,
+          "std": 0.008,
+          "min": 1.256,
+          "max": 1.271,
+          "values": [
+            1.271,
+            1.256,
+            1.264
+          ]
+        },
+        "mtp_pass_speedup": {
+          "mean": 2.431,
+          "std": 0.005,
+          "min": 2.427,
+          "max": 2.437,
+          "values": [
+            2.43,
+            2.437,
+            2.427
+          ]
+        },
+        "mtp_decode_speedup": {
+          "mean": 3.005,
+          "std": 0.006,
+          "min": 2.998,
+          "max": 3.01,
+          "values": [
+            3.008,
+            3.01,
+            2.998
+          ]
+        }
+      }
+    }
+  },
+  "runs": {
+    "SoftMTP_8m_s42": {
+      "id": "SoftMTP_8m_s42",
+      "branch": "SoftMTP-AB",
+      "scale": "8M",
+      "description": "8M Clean-First Teacher + Soft-MTP (arXiv:2610.38331) + Masked-KL CAD/CopyAug + 5-ep RelaxQAT [s42]",
+      "params_m": 8.69,
+      "int4_mb": 4.4,
+      "clean_em_free": 76.63,
+      "clean_em_trie": 79.21,
+      "tool_acc": 91.24,
+      "multi_arg_em": 50.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 96.0,
+          "arg_em": 50.0,
+          "arg_f1": 69.58,
+          "exact_match": 50.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 98.5,
+          "tool_acc": 86.0,
+          "arg_em": 86.5,
+          "arg_f1": 86.5,
+          "exact_match": 77.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 88.79,
+          "arg_em": 91.38,
+          "arg_f1": 91.38,
+          "exact_match": 88.79,
+          "false_trigger": 11.21,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.91,
+          "arg_em": 76.85,
+          "arg_f1": 77.16,
+          "exact_match": 75.93,
+          "false_trigger": 0.0,
+          "false_abstention": 1.39
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 96.0,
+          "arg_em": 50.0,
+          "arg_f1": 72.65,
+          "exact_match": 50.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 87.5,
+          "arg_em": 86.5,
+          "arg_f1": 86.5,
+          "exact_match": 77.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 88.79,
+          "arg_em": 91.38,
+          "arg_f1": 91.38,
+          "exact_match": 88.79,
+          "false_trigger": 11.21,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.91,
+          "arg_em": 83.8,
+          "arg_f1": 85.03,
+          "exact_match": 82.87,
+          "false_trigger": 0.0,
+          "false_abstention": 1.39
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 461,
+        "false_abstention": 9,
+        "missing_arg": 15,
+        "extra_arg": 31,
+        "false_trigger": 13,
+        "wrong_tool": 29,
+        "wrong_arg_value": 19,
+        "wrong_arg_key": 5
+      },
+      "m_un72_trie": 41.67,
+      "c_un12_trie": 50.0,
+      "synth_noise_em": 32.3,
+      "real_asr_clean_em": 69.59,
+      "real_asr_clean_tool": 90.55,
+      "real_asr_noisy_em": 67.53,
+      "real_asr_noisy_tool": 88.83,
+      "negation_12": 66.67,
+      "clinc_oos": 77.6,
+      "bpb_fp32": 0.735,
+      "bpb_int4": 0.734,
+      "mtp_pass_speedup": 2.458,
+      "mtp_decode_speedup": 3.059,
+      "bit_exact": "582/582",
+      "train_config": {
+        "epochs": 14,
+        "lr": 0.0003,
+        "replay_weight": 0.1,
+        "kl_weight": 0.05,
+        "replay_only_kl": false,
+        "lora_r": 0,
+        "qad_mode": "relaxqat",
+        "qad_epochs": 5,
+        "qad_lr": 0.0001,
+        "train_rows_count": 2428,
+        "best_val_ce": 0.27515,
+        "train_time_s": 23.6
+      },
+      "status": "RELEASE_SEED",
+      "tier": "TinyTools-8M",
+      "seed": 42,
+      "soft_mtp": true,
+      "checkpoint_dir": "runs/release_multiseed/SoftMTP_8m_s42"
+    },
+    "TinyTools8M_relaxqat_s42": {
+      "id": "TinyTools8M_relaxqat_s42",
+      "branch": "Release-MultiSeed",
+      "scale": "8M",
+      "description": "8M Clean-First Teacher + Masked-KL Joint CAD/CopyAug + MTP-3 + 5-ep RelaxQAT",
+      "params_m": 8.69,
+      "int4_mb": 4.4,
+      "clean_em_free": 77.84,
+      "clean_em_trie": 80.41,
+      "tool_acc": 92.1,
+      "multi_arg_em": 62.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 100.0,
+          "arg_em": 60.0,
+          "arg_f1": 77.45,
+          "exact_match": 60.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 99.5,
+          "tool_acc": 88.5,
+          "arg_em": 86.0,
+          "arg_f1": 86.0,
+          "exact_match": 78.5,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.97,
+          "arg_em": 93.97,
+          "arg_f1": 93.97,
+          "exact_match": 93.97,
+          "false_trigger": 6.03,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.59,
+          "arg_em": 75.46,
+          "arg_f1": 76.7,
+          "exact_match": 72.69,
+          "false_trigger": 0.0,
+          "false_abstention": 2.31
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 100.0,
+          "arg_em": 62.0,
+          "arg_f1": 79.45,
+          "exact_match": 62.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 88.5,
+          "arg_em": 86.5,
+          "arg_f1": 86.5,
+          "exact_match": 78.5,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.97,
+          "arg_em": 93.97,
+          "arg_f1": 93.97,
+          "exact_match": 93.97,
+          "false_trigger": 6.03,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.59,
+          "arg_em": 81.94,
+          "arg_f1": 83.8,
+          "exact_match": 79.17,
+          "false_trigger": 0.0,
+          "false_abstention": 2.31
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 468,
+        "extra_arg": 30,
+        "false_abstention": 9,
+        "missing_arg": 11,
+        "wrong_tool": 30,
+        "wrong_arg_value": 18,
+        "wrong_arg_key": 9,
+        "false_trigger": 7
+      },
+      "m_un72_trie": 43.06,
+      "c_un12_trie": 58.33,
+      "synth_noise_em": 32.3,
+      "real_asr_clean_em": 70.27,
+      "real_asr_clean_tool": 90.89,
+      "real_asr_noisy_em": 67.87,
+      "real_asr_noisy_tool": 89.0,
+      "negation_12": 75.0,
+      "clinc_oos": 84.4,
+      "bpb_fp32": 0.707,
+      "bpb_int4": 0.703,
+      "mtp_pass_speedup": 2.475,
+      "mtp_decode_speedup": 3.085,
+      "bit_exact": "582/582",
+      "train_config": {
+        "epochs": 14,
+        "lr": 0.0003,
+        "replay_weight": 0.1,
+        "kl_weight": 0.05,
+        "replay_only_kl": false,
+        "lora_r": 0,
+        "qad_mode": "relaxqat",
+        "qad_epochs": 5,
+        "qad_lr": 0.0001,
+        "train_rows_count": 2428,
+        "best_val_ce": 0.28047,
+        "train_time_s": 17.8
+      },
+      "status": "RELEASE_SEED",
+      "tier": "TinyTools-8M",
+      "seed": 42,
+      "soft_mtp": false,
+      "checkpoint_dir": "runs/hero_tool/H5_8m_clean_cad_mtp3_relaxqat"
+    },
+    "TinyTools8M_relaxqat_s43": {
+      "id": "TinyTools8M_relaxqat_s43",
+      "branch": "Release-MultiSeed",
+      "scale": "8M",
+      "description": "8M 4k Clean-First (a=0.10, b=0.05, 2x Multi-Arg) + MTP-3 + 5-ep Masked-KL RelaxQAT (CAD+CopyAug) [s43]",
+      "params_m": 8.69,
+      "int4_mb": 4.4,
+      "clean_em_free": 75.6,
+      "clean_em_trie": 77.66,
+      "tool_acc": 90.72,
+      "multi_arg_em": 56.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 52.0,
+          "arg_f1": 70.6,
+          "exact_match": 52.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 98.5,
+          "tool_acc": 88.0,
+          "arg_em": 86.5,
+          "arg_f1": 86.5,
+          "exact_match": 79.0,
+          "false_trigger": 0.0,
+          "false_abstention": 3.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 98.28,
+          "tool_acc": 86.21,
+          "arg_em": 87.93,
+          "arg_f1": 87.93,
+          "exact_match": 86.21,
+          "false_trigger": 13.79,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 98.15,
+          "tool_acc": 91.2,
+          "arg_em": 75.0,
+          "arg_f1": 76.23,
+          "exact_match": 72.22,
+          "false_trigger": 0.0,
+          "false_abstention": 1.39
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 56.0,
+          "arg_f1": 73.93,
+          "exact_match": 56.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 89.5,
+          "arg_em": 86.5,
+          "arg_f1": 86.5,
+          "exact_match": 79.0,
+          "false_trigger": 0.0,
+          "false_abstention": 3.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 86.21,
+          "arg_em": 87.93,
+          "arg_f1": 87.93,
+          "exact_match": 86.21,
+          "false_trigger": 13.79,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.59,
+          "arg_em": 80.09,
+          "arg_f1": 82.25,
+          "exact_match": 76.85,
+          "false_trigger": 0.0,
+          "false_abstention": 1.39
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 452,
+        "extra_arg": 31,
+        "false_abstention": 10,
+        "missing_arg": 15,
+        "false_trigger": 16,
+        "wrong_tool": 28,
+        "wrong_arg_value": 22,
+        "wrong_arg_key": 8
+      },
+      "m_un72_trie": 36.11,
+      "c_un12_trie": 66.67,
+      "synth_noise_em": 30.41,
+      "real_asr_clean_em": 67.35,
+      "real_asr_clean_tool": 89.86,
+      "real_asr_noisy_em": 65.29,
+      "real_asr_noisy_tool": 87.46,
+      "negation_12": 75.0,
+      "clinc_oos": 77.8,
+      "bpb_fp32": 0.703,
+      "bpb_int4": 0.742,
+      "mtp_pass_speedup": 2.46,
+      "mtp_decode_speedup": 3.06,
+      "bit_exact": "582/582",
+      "train_config": {
+        "epochs": 14,
+        "lr": 0.0003,
+        "replay_weight": 0.1,
+        "kl_weight": 0.05,
+        "replay_only_kl": false,
+        "lora_r": 0,
+        "qad_mode": "relaxqat",
+        "qad_epochs": 5,
+        "qad_lr": 0.0001,
+        "train_rows_count": 2428,
+        "best_val_ce": 0.3018,
+        "train_time_s": 22.7
+      },
+      "status": "RELEASE_SEED",
+      "tier": "TinyTools-8M",
+      "seed": 43,
+      "soft_mtp": false,
+      "checkpoint_dir": "runs/release_multiseed/TinyTools8M_relaxqat_s43"
+    },
+    "TinyTools8M_relaxqat_s44": {
+      "id": "TinyTools8M_relaxqat_s44",
+      "branch": "Release-MultiSeed",
+      "scale": "8M",
+      "description": "8M 4k Clean-First (a=0.10, b=0.05, 2x Multi-Arg) + MTP-3 + 5-ep Masked-KL RelaxQAT (CAD+CopyAug) [s44]",
+      "params_m": 8.69,
+      "int4_mb": 4.4,
+      "clean_em_free": 77.15,
+      "clean_em_trie": 78.69,
+      "tool_acc": 90.55,
+      "multi_arg_em": 56.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 54.0,
+          "arg_f1": 72.93,
+          "exact_match": 54.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 87.5,
+          "arg_em": 88.5,
+          "arg_f1": 88.5,
+          "exact_match": 78.5,
+          "false_trigger": 0.0,
+          "false_abstention": 3.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.24,
+          "arg_em": 93.97,
+          "arg_f1": 93.97,
+          "exact_match": 92.24,
+          "false_trigger": 7.76,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 99.07,
+          "tool_acc": 89.81,
+          "arg_em": 76.39,
+          "arg_f1": 77.01,
+          "exact_match": 73.15,
+          "false_trigger": 0.0,
+          "false_abstention": 2.78
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 56.0,
+          "arg_f1": 72.4,
+          "exact_match": 56.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 87.5,
+          "arg_em": 88.5,
+          "arg_f1": 88.5,
+          "exact_match": 78.5,
+          "false_trigger": 0.0,
+          "false_abstention": 3.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.24,
+          "arg_em": 93.97,
+          "arg_f1": 93.97,
+          "exact_match": 92.24,
+          "false_trigger": 7.76,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 90.74,
+          "arg_em": 80.56,
+          "arg_f1": 81.79,
+          "exact_match": 76.85,
+          "false_trigger": 0.0,
+          "false_abstention": 2.78
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 458,
+        "extra_arg": 27,
+        "false_abstention": 13,
+        "missing_arg": 15,
+        "false_trigger": 9,
+        "wrong_arg_value": 18,
+        "wrong_tool": 33,
+        "wrong_arg_key": 9
+      },
+      "m_un72_trie": 33.33,
+      "c_un12_trie": 50.0,
+      "synth_noise_em": 31.27,
+      "real_asr_clean_em": 70.27,
+      "real_asr_clean_tool": 91.07,
+      "real_asr_noisy_em": 67.7,
+      "real_asr_noisy_tool": 88.14,
+      "negation_12": 83.33,
+      "clinc_oos": 83.4,
+      "bpb_fp32": 0.707,
+      "bpb_int4": 0.749,
+      "mtp_pass_speedup": 2.469,
+      "mtp_decode_speedup": 3.069,
+      "bit_exact": "582/582",
+      "train_config": {
+        "epochs": 14,
+        "lr": 0.0003,
+        "replay_weight": 0.1,
+        "kl_weight": 0.05,
+        "replay_only_kl": false,
+        "lora_r": 0,
+        "qad_mode": "relaxqat",
+        "qad_epochs": 5,
+        "qad_lr": 0.0001,
+        "train_rows_count": 2428,
+        "best_val_ce": 0.31177,
+        "train_time_s": 23.4
+      },
+      "status": "RELEASE_SEED",
+      "tier": "TinyTools-8M",
+      "seed": 44,
+      "soft_mtp": false,
+      "checkpoint_dir": "runs/release_multiseed/TinyTools8M_relaxqat_s44"
+    },
+    "TinyTools3M_relaxqat_s42": {
+      "id": "TinyTools3M_relaxqat_s42",
+      "branch": "Release-MultiSeed",
+      "scale": "3M",
+      "description": "3M 2k Clean-First (a=0.15, b=0.10, 2x Multi-Arg) + MTP-3 + 5-ep Masked-KL RelaxQAT (light CAD) [s42]",
+      "params_m": 2.31,
+      "int4_mb": 1.171,
+      "clean_em_free": 72.68,
+      "clean_em_trie": 76.29,
+      "tool_acc": 90.03,
+      "multi_arg_em": 52.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 96.0,
+          "tool_acc": 94.0,
+          "arg_em": 52.0,
+          "arg_f1": 70.27,
+          "exact_match": 52.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 99.5,
+          "tool_acc": 87.5,
+          "arg_em": 87.5,
+          "arg_f1": 87.5,
+          "exact_match": 79.5,
+          "false_trigger": 0.0,
+          "false_abstention": 1.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 84.48,
+          "arg_em": 87.07,
+          "arg_f1": 87.07,
+          "exact_match": 84.48,
+          "false_trigger": 15.52,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 99.07,
+          "tool_acc": 92.13,
+          "arg_em": 67.13,
+          "arg_f1": 68.98,
+          "exact_match": 64.81,
+          "false_trigger": 0.0,
+          "false_abstention": 1.39
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 52.0,
+          "arg_f1": 73.43,
+          "exact_match": 52.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 88.0,
+          "arg_em": 87.5,
+          "arg_f1": 87.5,
+          "exact_match": 79.5,
+          "false_trigger": 0.0,
+          "false_abstention": 1.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 84.48,
+          "arg_em": 87.07,
+          "arg_f1": 87.07,
+          "exact_match": 84.48,
+          "false_trigger": 15.52,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.06,
+          "arg_em": 77.31,
+          "arg_f1": 80.09,
+          "exact_match": 74.54,
+          "false_trigger": 0.0,
+          "false_abstention": 1.39
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 444,
+        "extra_arg": 36,
+        "false_abstention": 5,
+        "missing_arg": 12,
+        "false_trigger": 18,
+        "wrong_arg_value": 21,
+        "wrong_arg_key": 11,
+        "wrong_tool": 35
+      },
+      "m_un72_trie": 31.94,
+      "c_un12_trie": 25.0,
+      "synth_noise_em": 30.93,
+      "real_asr_clean_em": 68.21,
+      "real_asr_clean_tool": 88.14,
+      "real_asr_noisy_em": 65.12,
+      "real_asr_noisy_tool": 85.4,
+      "negation_12": 33.33,
+      "clinc_oos": 77.0,
+      "bpb_fp32": 1.086,
+      "bpb_int4": 1.153,
+      "mtp_pass_speedup": 2.444,
+      "mtp_decode_speedup": 3.017,
+      "bit_exact": "582/582",
+      "train_config": {
+        "epochs": 16,
+        "lr": 0.0003,
+        "replay_weight": 0.15,
+        "kl_weight": 0.1,
+        "replay_only_kl": false,
+        "lora_r": 0,
+        "qad_mode": "relaxqat",
+        "qad_epochs": 5,
+        "qad_lr": 0.0001,
+        "train_rows_count": 2428,
+        "best_val_ce": 0.31124,
+        "train_time_s": 21.0
+      },
+      "status": "RELEASE_SEED",
+      "tier": "TinyTools-3M",
+      "seed": 42,
+      "soft_mtp": false,
+      "checkpoint_dir": "runs/release_multiseed/TinyTools3M_relaxqat_s42"
+    },
+    "TinyTools3M_relaxqat_s43": {
+      "id": "TinyTools3M_relaxqat_s43",
+      "branch": "Release-MultiSeed",
+      "scale": "3M",
+      "description": "3M 2k Clean-First (a=0.15, b=0.10, 2x Multi-Arg) + MTP-3 + 5-ep Masked-KL RelaxQAT (light CAD) [s43]",
+      "params_m": 2.31,
+      "int4_mb": 1.171,
+      "clean_em_free": 73.2,
+      "clean_em_trie": 77.15,
+      "tool_acc": 89.18,
+      "multi_arg_em": 52.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 98.0,
+          "tool_acc": 98.0,
+          "arg_em": 48.0,
+          "arg_f1": 63.01,
+          "exact_match": 48.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 84.5,
+          "arg_em": 88.5,
+          "arg_f1": 88.5,
+          "exact_match": 78.0,
+          "false_trigger": 0.0,
+          "false_abstention": 1.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 86.21,
+          "arg_em": 89.66,
+          "arg_f1": 89.66,
+          "exact_match": 86.21,
+          "false_trigger": 13.79,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 98.61,
+          "tool_acc": 91.2,
+          "arg_em": 70.37,
+          "arg_f1": 71.6,
+          "exact_match": 67.59,
+          "false_trigger": 0.0,
+          "false_abstention": 1.39
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 100.0,
+          "arg_em": 52.0,
+          "arg_f1": 69.01,
+          "exact_match": 52.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 84.5,
+          "arg_em": 88.5,
+          "arg_f1": 88.5,
+          "exact_match": 78.0,
+          "false_trigger": 0.0,
+          "false_abstention": 1.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 86.21,
+          "arg_em": 89.66,
+          "arg_f1": 89.66,
+          "exact_match": 86.21,
+          "false_trigger": 13.79,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.59,
+          "arg_em": 80.56,
+          "arg_f1": 82.1,
+          "exact_match": 77.31,
+          "false_trigger": 0.0,
+          "false_abstention": 1.39
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 449,
+        "extra_arg": 23,
+        "wrong_tool": 41,
+        "wrong_arg_value": 24,
+        "missing_arg": 14,
+        "false_trigger": 16,
+        "wrong_arg_key": 9,
+        "false_abstention": 6
+      },
+      "m_un72_trie": 41.67,
+      "c_un12_trie": 50.0,
+      "synth_noise_em": 35.4,
+      "real_asr_clean_em": 67.35,
+      "real_asr_clean_tool": 86.94,
+      "real_asr_noisy_em": 64.95,
+      "real_asr_noisy_tool": 84.71,
+      "negation_12": 50.0,
+      "clinc_oos": 80.2,
+      "bpb_fp32": 1.061,
+      "bpb_int4": 1.046,
+      "mtp_pass_speedup": 2.478,
+      "mtp_decode_speedup": 3.075,
+      "bit_exact": "582/582",
+      "train_config": {
+        "epochs": 16,
+        "lr": 0.0003,
+        "replay_weight": 0.15,
+        "kl_weight": 0.1,
+        "replay_only_kl": false,
+        "lora_r": 0,
+        "qad_mode": "relaxqat",
+        "qad_epochs": 5,
+        "qad_lr": 0.0001,
+        "train_rows_count": 2428,
+        "best_val_ce": 0.346,
+        "train_time_s": 27.2
+      },
+      "status": "RELEASE_SEED",
+      "tier": "TinyTools-3M",
+      "seed": 43,
+      "soft_mtp": false,
+      "checkpoint_dir": "runs/release_multiseed/TinyTools3M_relaxqat_s43"
+    },
+    "TinyTools3M_relaxqat_s44": {
+      "id": "TinyTools3M_relaxqat_s44",
+      "branch": "Release-MultiSeed",
+      "scale": "3M",
+      "description": "3M 2k Clean-First (a=0.15, b=0.10, 2x Multi-Arg) + MTP-3 + 5-ep Masked-KL RelaxQAT (light CAD) [s44]",
+      "params_m": 2.31,
+      "int4_mb": 1.171,
+      "clean_em_free": 70.79,
+      "clean_em_trie": 74.74,
+      "tool_acc": 87.97,
+      "multi_arg_em": 54.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 96.0,
+          "arg_em": 48.0,
+          "arg_f1": 66.51,
+          "exact_match": 48.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 98.5,
+          "tool_acc": 80.5,
+          "arg_em": 83.0,
+          "arg_f1": 83.0,
+          "exact_match": 68.5,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 98.28,
+          "tool_acc": 87.07,
+          "arg_em": 87.93,
+          "arg_f1": 87.93,
+          "exact_match": 87.07,
+          "false_trigger": 12.93,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 95.83,
+          "tool_acc": 89.35,
+          "arg_em": 72.22,
+          "arg_f1": 73.46,
+          "exact_match": 69.44,
+          "false_trigger": 0.0,
+          "false_abstention": 0.46
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 96.0,
+          "arg_em": 54.0,
+          "arg_f1": 74.02,
+          "exact_match": 54.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 82.0,
+          "arg_em": 83.0,
+          "arg_f1": 83.0,
+          "exact_match": 68.5,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 87.07,
+          "arg_em": 87.93,
+          "arg_f1": 87.93,
+          "exact_match": 87.07,
+          "false_trigger": 12.93,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.13,
+          "arg_em": 81.94,
+          "arg_f1": 84.41,
+          "exact_match": 78.7,
+          "false_trigger": 0.0,
+          "false_abstention": 0.46
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 435,
+        "extra_arg": 42,
+        "wrong_tool": 50,
+        "wrong_arg_value": 18,
+        "false_trigger": 15,
+        "wrong_arg_key": 9,
+        "missing_arg": 8,
+        "false_abstention": 5
+      },
+      "m_un72_trie": 41.67,
+      "c_un12_trie": 33.33,
+      "synth_noise_em": 32.82,
+      "real_asr_clean_em": 66.32,
+      "real_asr_clean_tool": 86.6,
+      "real_asr_noisy_em": 63.23,
+      "real_asr_noisy_tool": 84.02,
+      "negation_12": 50.0,
+      "clinc_oos": 79.2,
+      "bpb_fp32": 1.063,
+      "bpb_int4": 1.054,
+      "mtp_pass_speedup": 2.478,
+      "mtp_decode_speedup": 3.062,
+      "bit_exact": "582/582",
+      "train_config": {
+        "epochs": 16,
+        "lr": 0.0003,
+        "replay_weight": 0.15,
+        "kl_weight": 0.1,
+        "replay_only_kl": false,
+        "lora_r": 0,
+        "qad_mode": "relaxqat",
+        "qad_epochs": 5,
+        "qad_lr": 0.0001,
+        "train_rows_count": 2428,
+        "best_val_ce": 0.33447,
+        "train_time_s": 47.9
+      },
+      "status": "RELEASE_SEED",
+      "tier": "TinyTools-3M",
+      "seed": 44,
+      "soft_mtp": false,
+      "checkpoint_dir": "runs/release_multiseed/TinyTools3M_relaxqat_s44"
+    },
+    "TinyTools1M_relaxqat_s42": {
+      "id": "TinyTools1M_relaxqat_s42",
+      "branch": "Release-MultiSeed",
+      "scale": "1M",
+      "description": "1M 2k Stage-2 (a=0.25, b=0.20) + MTP-3 + 5-ep RelaxQAT [s42]",
+      "params_m": 0.71,
+      "int4_mb": 0.361,
+      "clean_em_free": 71.99,
+      "clean_em_trie": 76.12,
+      "tool_acc": 89.52,
+      "multi_arg_em": 44.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 38.0,
+          "arg_f1": 60.6,
+          "exact_match": 38.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 98.5,
+          "tool_acc": 85.0,
+          "arg_em": 92.0,
+          "arg_f1": 92.0,
+          "exact_match": 79.0,
+          "false_trigger": 0.0,
+          "false_abstention": 3.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 99.14,
+          "tool_acc": 86.21,
+          "arg_em": 92.24,
+          "arg_f1": 92.24,
+          "exact_match": 86.21,
+          "false_trigger": 13.79,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 99.07,
+          "tool_acc": 92.59,
+          "arg_em": 67.13,
+          "arg_f1": 68.06,
+          "exact_match": 65.74,
+          "false_trigger": 0.0,
+          "false_abstention": 0.46
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 94.0,
+          "arg_em": 44.0,
+          "arg_f1": 65.6,
+          "exact_match": 44.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 86.0,
+          "arg_em": 92.5,
+          "arg_f1": 92.5,
+          "exact_match": 79.5,
+          "false_trigger": 0.0,
+          "false_abstention": 3.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 86.21,
+          "arg_em": 93.1,
+          "arg_f1": 93.1,
+          "exact_match": 86.21,
+          "false_trigger": 13.79,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.52,
+          "arg_em": 76.85,
+          "arg_f1": 78.09,
+          "exact_match": 75.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.46
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 443,
+        "false_abstention": 8,
+        "missing_arg": 19,
+        "false_trigger": 16,
+        "wrong_tool": 37,
+        "wrong_arg_value": 26,
+        "extra_arg": 21,
+        "wrong_arg_key": 12
+      },
+      "m_un72_trie": 29.17,
+      "c_un12_trie": 16.67,
+      "synth_noise_em": 36.43,
+      "real_asr_clean_em": 68.9,
+      "real_asr_clean_tool": 88.49,
+      "real_asr_noisy_em": 65.81,
+      "real_asr_noisy_tool": 85.74,
+      "negation_12": 0.0,
+      "clinc_oos": 80.8,
+      "bpb_fp32": 1.274,
+      "bpb_int4": 1.271,
+      "mtp_pass_speedup": 2.43,
+      "mtp_decode_speedup": 3.008,
+      "bit_exact": "582/582",
+      "train_config": {
+        "epochs": 18,
+        "lr": 0.0005,
+        "replay_weight": 0.25,
+        "kl_weight": 0.2,
+        "replay_only_kl": false,
+        "lora_r": 0,
+        "qad_mode": "relaxqat",
+        "qad_epochs": 5,
+        "qad_lr": 0.0001,
+        "best_val_ce": 0.44157,
+        "train_time_s": 11.4
+      },
+      "status": "RELEASE_SEED",
+      "tier": "TinyTools-1M",
+      "seed": 42,
+      "soft_mtp": false,
+      "checkpoint_dir": "runs/release_multiseed/TinyTools1M_relaxqat_s42"
+    },
+    "TinyTools1M_relaxqat_s43": {
+      "id": "TinyTools1M_relaxqat_s43",
+      "branch": "Release-MultiSeed",
+      "scale": "1M",
+      "description": "1M 2k Stage-2 (a=0.25, b=0.20) + MTP-3 + 5-ep RelaxQAT [s43]",
+      "params_m": 0.71,
+      "int4_mb": 0.361,
+      "clean_em_free": 65.64,
+      "clean_em_trie": 70.96,
+      "tool_acc": 86.77,
+      "multi_arg_em": 50.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 96.0,
+          "tool_acc": 94.0,
+          "arg_em": 34.0,
+          "arg_f1": 55.74,
+          "exact_match": 34.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 98.5,
+          "tool_acc": 84.0,
+          "arg_em": 85.0,
+          "arg_f1": 85.0,
+          "exact_match": 72.5,
+          "false_trigger": 0.0,
+          "false_abstention": 0.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 99.14,
+          "tool_acc": 80.17,
+          "arg_em": 83.62,
+          "arg_f1": 83.62,
+          "exact_match": 80.17,
+          "false_trigger": 19.83,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 98.15,
+          "tool_acc": 87.96,
+          "arg_em": 63.89,
+          "arg_f1": 65.43,
+          "exact_match": 58.8,
+          "false_trigger": 0.0,
+          "false_abstention": 0.46
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 98.0,
+          "arg_em": 50.0,
+          "arg_f1": 68.11,
+          "exact_match": 50.0,
+          "false_trigger": 0.0,
+          "false_abstention": 0.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 84.5,
+          "arg_em": 85.5,
+          "arg_f1": 85.5,
+          "exact_match": 72.5,
+          "false_trigger": 0.0,
+          "false_abstention": 0.5
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 80.17,
+          "arg_em": 83.62,
+          "arg_f1": 83.62,
+          "exact_match": 80.17,
+          "false_trigger": 19.83,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 89.81,
+          "arg_em": 75.46,
+          "arg_f1": 77.31,
+          "exact_match": 69.44,
+          "false_trigger": 0.0,
+          "false_abstention": 0.46
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 413,
+        "extra_arg": 36,
+        "missing_arg": 18,
+        "wrong_arg_key": 16,
+        "wrong_tool": 52,
+        "wrong_arg_value": 22,
+        "false_trigger": 23,
+        "false_abstention": 2
+      },
+      "m_un72_trie": 29.17,
+      "c_un12_trie": 8.33,
+      "synth_noise_em": 31.44,
+      "real_asr_clean_em": 62.54,
+      "real_asr_clean_tool": 85.74,
+      "real_asr_noisy_em": 59.45,
+      "real_asr_noisy_tool": 82.3,
+      "negation_12": 0.0,
+      "clinc_oos": 76.2,
+      "bpb_fp32": 1.277,
+      "bpb_int4": 1.256,
+      "mtp_pass_speedup": 2.437,
+      "mtp_decode_speedup": 3.01,
+      "bit_exact": "582/582",
+      "train_config": {
+        "epochs": 18,
+        "lr": 0.0005,
+        "replay_weight": 0.25,
+        "kl_weight": 0.2,
+        "replay_only_kl": false,
+        "lora_r": 0,
+        "qad_mode": "relaxqat",
+        "qad_epochs": 5,
+        "qad_lr": 0.0001,
+        "train_rows_count": 2249,
+        "best_val_ce": 0.43118,
+        "train_time_s": 11.4
+      },
+      "status": "RELEASE_SEED",
+      "tier": "TinyTools-1M",
+      "seed": 43,
+      "soft_mtp": false,
+      "checkpoint_dir": "runs/release_multiseed/TinyTools1M_relaxqat_s43"
+    },
+    "TinyTools1M_relaxqat_s44": {
+      "id": "TinyTools1M_relaxqat_s44",
+      "branch": "Release-MultiSeed",
+      "scale": "1M",
+      "description": "1M 2k Stage-2 (a=0.25, b=0.20) + MTP-3 + 5-ep RelaxQAT [s44]",
+      "params_m": 0.71,
+      "int4_mb": 0.361,
+      "clean_em_free": 70.62,
+      "clean_em_trie": 74.91,
+      "tool_acc": 88.14,
+      "multi_arg_em": 48.0,
+      "by_slice_free": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.0,
+          "arg_em": 36.0,
+          "arg_f1": 55.8,
+          "exact_match": 36.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 99.0,
+          "tool_acc": 84.5,
+          "arg_em": 88.5,
+          "arg_f1": 88.5,
+          "exact_match": 76.0,
+          "false_trigger": 0.0,
+          "false_abstention": 3.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 83.62,
+          "arg_em": 87.07,
+          "arg_f1": 87.07,
+          "exact_match": 83.62,
+          "false_trigger": 16.38,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 99.54,
+          "tool_acc": 92.59,
+          "arg_em": 68.06,
+          "arg_f1": 69.6,
+          "exact_match": 66.67,
+          "false_trigger": 0.0,
+          "false_abstention": 1.39
+        }
+      },
+      "by_slice_trie": {
+        "multi_arg": {
+          "n": 50,
+          "syntax_valid": 100.0,
+          "tool_acc": 92.0,
+          "arg_em": 48.0,
+          "arg_f1": 68.73,
+          "exact_match": 48.0,
+          "false_trigger": 0.0,
+          "false_abstention": 2.0
+        },
+        "no_arg": {
+          "n": 200,
+          "syntax_valid": 100.0,
+          "tool_acc": 84.5,
+          "arg_em": 89.0,
+          "arg_f1": 89.0,
+          "exact_match": 76.0,
+          "false_trigger": 0.0,
+          "false_abstention": 3.0
+        },
+        "no_tool": {
+          "n": 116,
+          "syntax_valid": 100.0,
+          "tool_acc": 83.62,
+          "arg_em": 87.07,
+          "arg_f1": 87.07,
+          "exact_match": 83.62,
+          "false_trigger": 16.38,
+          "false_abstention": 0.0
+        },
+        "single_arg": {
+          "n": 216,
+          "syntax_valid": 100.0,
+          "tool_acc": 93.06,
+          "arg_em": 76.85,
+          "arg_f1": 78.7,
+          "exact_match": 75.46,
+          "false_trigger": 0.0,
+          "false_abstention": 1.39
+        }
+      },
+      "error_taxonomy_trie": {
+        "correct": 436,
+        "extra_arg": 35,
+        "false_abstention": 10,
+        "missing_arg": 12,
+        "wrong_arg_key": 7,
+        "wrong_tool": 40,
+        "wrong_arg_value": 23,
+        "false_trigger": 19
+      },
+      "m_un72_trie": 30.56,
+      "c_un12_trie": 16.67,
+      "synth_noise_em": 32.99,
+      "real_asr_clean_em": 66.84,
+      "real_asr_clean_tool": 86.77,
+      "real_asr_noisy_em": 63.06,
+      "real_asr_noisy_tool": 82.47,
+      "negation_12": 0.0,
+      "clinc_oos": 83.4,
+      "bpb_fp32": 1.283,
+      "bpb_int4": 1.264,
+      "mtp_pass_speedup": 2.427,
+      "mtp_decode_speedup": 2.998,
+      "bit_exact": "582/582",
+      "train_config": {
+        "epochs": 18,
+        "lr": 0.0005,
+        "replay_weight": 0.25,
+        "kl_weight": 0.2,
+        "replay_only_kl": false,
+        "lora_r": 0,
+        "qad_mode": "relaxqat",
+        "qad_epochs": 5,
+        "qad_lr": 0.0001,
+        "train_rows_count": 2249,
+        "best_val_ce": 0.43666,
+        "train_time_s": 11.9
+      },
+      "status": "RELEASE_SEED",
+      "tier": "TinyTools-1M",
+      "seed": 44,
+      "soft_mtp": false,
+      "checkpoint_dir": "runs/release_multiseed/TinyTools1M_relaxqat_s44"
+    }
+  }
+}
